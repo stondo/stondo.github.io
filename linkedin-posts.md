@@ -1,3 +1,68 @@
+# LinkedIn posts for the two posts of 2026-11-28
+
+## GLM-5.3-Flash at 175 tok/s on two RTX PRO 6000: the default effort is `max`, and `high` leans past `low` (2026-11-28, image: static/glm53-effort-card.png)
+
+Published: 2026-11-28, about 20:40 CET. The post tool confirmed the post but returned no permalink. LinkedIn shows the link as https://lnkd.in/eJcqfnKr
+
+My coding agents were about to send almost every request to GLM-5.3-Flash at its most expensive reasoning effort.
+
+The stock chat template knows `low`, `high` and `max`. Any other name means `max`. So does no name at all. Coding clients send `medium` or `xhigh`, or nothing.
+
+I mounted a template override that maps those to `high`. Then I ran `low` against `high` nine times.
+
+• Core cases: 136 of 144 against 137 of 144.
+• HumanEval subset: 269 of 288 against 274 of 288.
+• Cost: 3,367 tokens and 18 s against 9,350 tokens and 53 s per pass.
+
+On short coding the two are equal. So I added hard sets: AIME 2025 and 2026, GPQA-Diamond, and five function-calling subsets.
+
+• AIME 2025: 14 of 30 against 17.
+• AIME 2026: 19 of 30 against 21.
+• GPQA-Diamond: 141 of 197 against 149.
+• Function calls: 83.9 % against 84.2 % of 1,240.
+
+Counted problem by problem, `high` solved 31 that `low` missed. `low` solved 18 that `high` missed. That is about 5 points toward `high`, with p = 0.085. A consistent lean, short of significance.
+
+`max` is not worth it. A merge-intervals task ran out of a 4,096-token budget four times out of four. `low` did it in 522 tokens.
+
+The build itself: 175 tok/s for one request on two RTX PRO 6000 cards, against 39 for the August build. It is now my main local model, ahead of Qwen3.8-Flash-Next.
+
+These are small local tests. The hard sets ran once per effort. Read the lean as a direction.
+
+The template override, speed tables, and the limits of the comparison:
+https://stondo.github.io/posts/glm-5.3-flash-low-vs-high-effort-two-rtx-pro-6000/
+
+---
+
+## DeepSeek-V4.1-Flash at 3-bit on two RTX PRO 6000: the tables on NVMe were never the problem (2026-11-28, image: static/v41-3bpw-card.png)
+
+Published: 2026-11-28, about 20:39 CET. The post tool confirmed the post but returned no permalink. LinkedIn shows the link as https://lnkd.in/eXaAXsev
+
+I spent a day proving myself wrong about DeepSeek-V4.1-Flash.
+
+The 3-bit two-card build wants about 260 GiB of host RAM. Mine has far less, and 128 GB more costs 2,200 CHF. So I ran it with its 111 GB of memory tables on NVMe.
+
+It worked. The model answered correctly at 73.6 GiB of process memory. But it decoded at 39 tok/s.
+
+I blamed the CUDA graphs, because a CPU read cannot run inside a captured graph. So I built a graph-safe read: a host thread fills a pinned buffer while the GPU waits on a flag inside the graph. It passed every test. The pack ran with its full decode graphs.
+
+Decode stayed at 73 to 101 tok/s.
+
+The reader takes 1 ms of an 11 ms step. So I turned the reads off completely, with the model answering from empty rows.
+
+Same speed. The tables on disk cost nothing in decode.
+
+Then I read how the pack's author measures. Code prompts, thinking off. On that kind of prompt I got 106 to 133 tok/s, against 157 to 210 published. Most of my gap was the prompt.
+
+I removed the model. GLM-5.3-Flash does 175 tok/s on the same cards. The RAM upgrade would have raised prefill only, so I did not buy it.
+
+Two habits I keep: read how the published numbers were measured, and turn off the part you suspect before you build a fix for it.
+
+Small local tests, one day, bands rather than exact figures:
+https://stondo.github.io/posts/deepseek-v41-flash-3bpw-engram-on-nvme-removed/
+
+---
+
 # LinkedIn posts for the three newest blog articles
 
 ## Inkling 2 Mini vs Flash-Next on one RTX 5090 (2026-11-25, image: static/inkling2-flashnext-card.png)
