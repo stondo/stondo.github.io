@@ -1,9 +1,9 @@
 ---
-title: "GLM-5.3-Flash on Two RTX PRO 6000 at 175 tok/s: The Default Effort Is `max`, and `high` Leans Past `low` on Hard Problems"
+title: "GLM-5.3-Flash on Two RTX PRO 6000 at 175 tok/s: The Costliest Effort Is the Default, and High Leans Past Low on Hard Problems"
 date: 2026-11-28T20:15:00+0100
 draft: false
-description: "GLM-5.3-Flash is now the main model on my two RTX PRO 6000 cards, at 175 tok/s against 39 for the August build. The stock template maps `medium`, `xhigh` and no effort name to `max`. With that fixed, I ran `low` against `high` nine times and added AIME, GPQA and function calling: a lean of about 5 points toward `high`, short of significance, at 2.8 times the tokens of `low`."
-summary: "A new SGLang build takes GLM-5.3-Flash from 39 to 175 tok/s on two RTX PRO 6000 cards and makes it my main model over Qwen3.8-Flash-Next. Its chat template sends most client requests to `max`, so I mounted an override that maps them to `high`. Nine runs show `low` and `high` equal on short coding. On AIME, GPQA and function calling, `high` solved 31 problems that `low` missed and `low` solved 18 that `high` missed (p = 0.085), and `high` costs 2.8 times the tokens. The setting I keep: `high` for the main agent, `low` for easy work, `max` only by name."
+description: "GLM-5.3-Flash is now the main model on my two RTX PRO 6000 cards, at 175 tok/s against 39 for the August build. The stock template maps medium, xhigh and no effort name to max. With that fixed, I ran low against high nine times and added AIME, GPQA and function calling: a lean of about 5 points toward high, short of significance, at 2.8 times the tokens of low."
+summary: "A new SGLang build takes GLM-5.3-Flash from 39 to 175 tok/s on two RTX PRO 6000 cards and makes it my main model over Qwen3.8-Flash-Next. Its chat template sends most client requests to max, so I mounted an override that maps them to high. Nine runs show low and high equal on short coding. On AIME, GPQA and function calling, high solved 31 problems that low missed and low solved 18 that high missed (p = 0.085), and high costs 2.8 times the tokens. The setting I keep: high for the main agent, low for easy work, max only by name."
 tags:
   - llm-inference
   - glm-5.3-flash
@@ -33,7 +33,6 @@ keywords:
   - GPQA
   - BFCL
 ---
-
 On November 28 I made GLM-5.3-Flash the main model on my two RTX PRO 6000
 cards. It took the place of Qwen3.8-Flash-Next.
 
