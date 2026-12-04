@@ -1,4 +1,36 @@
-# LinkedIn posts for the two posts of 2026-11-28
+# LinkedIn posts
+
+## Qwen4-35B-A3B on one RTX 5090 with Basalt: 50% faster than Inkling 2 Mini, and 600 W buys almost nothing (2026-12-04, image: static/qwen4-card.png)
+
+Published: 2026-12-04, about 12:54 CET, with the card image. The post tool confirmed the post but returned no permalink, and the activity page showed no URN for the new card yet (permalink pending).
+
+I moved my local coding model to Qwen4-35B-A3B today. It runs on one RTX 5090.
+
+SGLang's recipe for this card stops at a 32K context, because the experts and the cache share 32 GB. My agents need more. So I built Basalt from an open pull request and ran RadixArk's NVFP4 checkpoint with a 262K fp16 cache.
+
+I compared it with Inkling 2 Mini on the same tests, on the same day:
+
+• Generation: 431 against 285 tok/s on a short prompt, and 381 against 217 after a 104K-token prompt.
+• GSM8K, first 200: 198 against 195, which is inside the noise. Qwen4 used 279 tokens per problem, Inkling 2 Mini 545.
+• Tools, the agent loop and recall near 250K tokens: both pass.
+• One miss: Qwen4 called a 64x64 test image solid green. At 512x512 it answered right.
+
+The model has two drafters. MTP was 15 to 35% faster than DFlash 2 with thinking off. DFlash 2 was 5 to 8% faster with thinking on. I kept MTP.
+
+Then I raised the power limit from 450 W to 600 W, on the same service:
+
+• Generation: 433 against 425 tok/s, so no gain.
+• Reading a 104K-token prompt: 6.2 s against 5.8 s.
+• Peak board power: 457 W against 568 W.
+
+With 3B active parameters each token needs little compute, so the extra power had almost nothing to do. I set the card back to 450 W.
+
+These are small local tests, one run each, on an engine build that is not merged yet.
+
+The choice of weights, the build, the tables and the raw data:
+https://stondo.github.io/posts/qwen4-35b-a3b-basalt-rtx5090-vs-inkling-2-mini/
+
+---
 
 ## GLM-5.3-Flash at 175 tok/s on two RTX PRO 6000: the default effort is `max`, and `high` leans past `low` (2026-11-28, image: static/glm53-effort-card.png)
 
