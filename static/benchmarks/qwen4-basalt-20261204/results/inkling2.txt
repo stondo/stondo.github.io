@@ -1,0 +1,50 @@
+== inkling2 (cmp-inkling2, ~/.local/share/basalt/basalt-v0.6.2-linux-x64) ready after 9 s, VRAM 21227 MiB
+{"status": "ok", "max_context": 262144, "model": "inkling-2-mini", "images": true, "api_key": false, "loaded": true, "loading": false, "service": "basalt", "percent": null, "swap": null}
+[server] loaded   17.0GiB 3.3s  cuda0=14.0GiB ram=3.0GiB
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/fixturebench.py 8091 inkling2
+[inkling2] conv :  317.2 tok/s decode (3 runs of 454-672 tokens, temperature 0.6)
+[inkling2] prose:  291.0 tok/s decode (3 runs of 200-265 tokens, temperature 0.6)
+[inkling2] json :  637.7 tok/s decode (3 runs of 1200-1200 tokens, temperature 0.0)
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/decodebench.py 8091 inkling2 100000 5
+[inkling2] short prompt: ttft 0.02 s, decode 284.9 tok/s (sd 3.2, 5 runs of 768-768 tokens, finish ['length'], usage in stream: yes)
+[inkling2] long prompt (104019 tokens): first token after 7.8 s (13.4K tok/s prefill), then 217.4 tok/s decode over 900 tokens (4.1 s)
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/quiz.py 8091 inkling2
+[inkling2] quiz: 29/30 correct in 2s
+   FAIL: ('What is 5! - 3! ? Number only.', '117', ['114'])
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/hardquiz.py 8091 inkling2
+[inkling2] hardquiz: 24/24 correct | 6277 completion tokens | 14s | truncated=0
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/tests.py toolcall 8091
+toolcall: [('multiply', '{"a": 27, "b": 43}')]
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/agentloop.py 8091
+== 1. thinking default ==
+  no kwargs                finish=stop   completion_tokens=  336 reasoning_chars=  451 content='e ball. ✓\n\nAnswer: 0.05 euro' (0.7s)
+  enable_thinking=true     finish=stop   completion_tokens=  336 reasoning_chars=  451 content='e ball. ✓\n\nAnswer: 0.05 euro' (0.7s)
+  enable_thinking=false    finish=stop   completion_tokens=   77 reasoning_chars=    0 content='\nx = 0.05\n\nAnswer: 0.05 euro' (0.2s)
+== 2. tool loop, default kwargs ==
+  final after 3 steps, 3 tool calls: 'RESULT: 76, light rain' -> PASS
+  calls: [('lookup_order', {'order_id': 'ORD-42'}), ('add', {'a': 55, 'b': 21}), ('get_weather', {'city': 'Torino'})]
+  call sequence PASS (expected [('lookup_order', {'order_id': 'ORD-42'}), ('add', {'a': 55, 'b': 21}), ('get_weather', {'city': 'Torino'})])
+== 2. tool loop, enable_thinking=true ==
+  final after 3 steps, 3 tool calls: 'RESULT: 76, light rain' -> PASS
+  calls: [('lookup_order', {'order_id': 'ORD-42'}), ('add', {'a': 55, 'b': 21}), ('get_weather', {'city': 'Torino'})]
+  call sequence PASS (expected [('lookup_order', {'order_id': 'ORD-42'}), ('add', {'a': 55, 'b': 21}), ('get_weather', {'city': 'Torino'})])
+== 3. plain multi-turn chat ==
+  Q: Remember these three codes: ALPHA=17, BRAVO= A: 'OK' PASS
+  Q: What is BRAVO plus CHARLIE? Number only.     A: '64' PASS
+  Q: And ALPHA times 2? Number only.              A: '34' PASS
+  Q: Which code had value 23? Name only.          A: 'BRAVO' PASS
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/vision.py 8091
+  [thinking=False] PASS: 'Top-left: red; top-right: green; bottom-left: blue; bottom-right: yellow.'
+  [thinking=True] PASS: 'Top-left: red; top-right: green; bottom-left: blue; bottom-right: yellow.'
+  [thinking=False] PASS: 'The exact centre is the intersection where the four colours meet, and the four colours are red, green, blue, and yellow.'
+  [thinking=False] PASS: 'The image shows a simple four-quadrant color grid with red in the top-left, green in the top-right, blue in the bottom-left, and yellow in the bottom-right.'
+vision port 8091: 4/4 mention all four colours
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/needle.py 8091 250000 0.5
+port 8091 n~250000 pos=0.5: 260950 prompt tok, 34s, finish=stop
+  answer: 'NEEDLE-250000-50-XK47'
+  needle found: PASS  (expected NEEDLE-250000-50-XK47)
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/gsm8k.py 8091 inkling2 200 1
+[inkling2] GSM8K first 200: 195/200 = 97.5% (+/- 2.2)  mean 545 completion tokens, 249 s wall, 0 cut by max_tokens, 0 request errors
+VRAM at end 21925 MiB
+server log error lines: 0
+stopped, VRAM 2519 MiB

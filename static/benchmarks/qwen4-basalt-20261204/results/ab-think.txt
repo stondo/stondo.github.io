@@ -1,0 +1,9 @@
+== cmp-qwen4
+[ab-cmp-qwen4] hardquiz: 24/24 correct | 6310 completion tokens | 13s | truncated=0
+[ab-cmp-qwen4] GSM8K first 60: 59/60 = 98.3% (+/- 3.2)  mean 256 completion tokens, 31 s wall, 0 cut by max_tokens, 0 request errors
+mean draft acceptance 77.0% over 84 requests
+== cmp-qwen4-dflash2
+[ab-cmp-qwen4-dflash2] hardquiz: 24/24 correct | 6288 completion tokens | 12s | truncated=0
+[ab-cmp-qwen4-dflash2] GSM8K first 60: 59/60 = 98.3% (+/- 3.2)  mean 256 completion tokens, 29 s wall, 0 cut by max_tokens, 0 request errors
+mean draft acceptance 77.4% over 84 requests
+service: active

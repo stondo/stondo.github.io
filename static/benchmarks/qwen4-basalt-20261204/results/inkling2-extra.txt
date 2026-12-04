@@ -1,0 +1,6 @@
+== vision 512x512 (inkling2)
+  [thinking=False] PASS: 'Top-left: red; top-right: green; bottom-left: blue; bottom-right: yellow.'
+  [thinking=True] PASS: 'Top-left: red; top-right: green; bottom-left: blue; bottom-right: yellow.'
+  [thinking=False] PASS: 'The exact centre is the intersection where the four quadrants meet, and the four colours are red (top-left), green (top-right), blue (bottom-left), and yellow (bottom-rig'
+  [thinking=False] PASS: 'A square divided into four equal quadrants colored red, green, blue, and yellow.'
+vision port 8091: 4/4 mention all four colours

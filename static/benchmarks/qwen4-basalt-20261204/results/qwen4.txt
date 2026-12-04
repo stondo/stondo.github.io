@@ -1,0 +1,68 @@
+== qwen4 (cmp-qwen4, ~/.local/share/basalt/basalt-qwen4-5612f23a) ready after 18 s, VRAM 23656 MiB
+{"status": "ok", "max_context": 262144, "model": "qwen4-35b-a3b", "images": true, "api_key": false, "loaded": true, "loading": false, "service": "basalt", "percent": null, "swap": null}
+[server] loaded   19.7GiB 11.5s  cuda0=19.2GiB ram=0.5GiB
+[server] kv       0.7/6.0GiB cuda0 elastic slots=1
+[server] slots    slots 1 × up to 262144 ctx, others queue
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/fixturebench.py 8091 qwen4
+[qwen4] conv :  477.4 tok/s decode (3 runs of 847-1137 tokens, temperature 0.6)
+[qwen4] prose:  414.6 tok/s decode (3 runs of 983-1200 tokens, temperature 0.6)
+[qwen4] json :  617.0 tok/s decode (3 runs of 1200-1200 tokens, temperature 0.0)
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/decodebench.py 8091 qwen4 100000 5
+[qwen4] short prompt: ttft 0.02 s, decode 430.9 tok/s (sd 3.7, 5 runs of 768-768 tokens, finish ['length'], usage in stream: yes)
+[qwen4] long prompt (103913 tokens): first token after 7.0 s (14.9K tok/s prefill), then 380.6 tok/s decode over 900 tokens (2.4 s)
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/quiz.py 8091 qwen4
+[qwen4] quiz: 30/30 correct in 2s
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/hardquiz.py 8091 qwen4
+[qwen4] hardquiz: 24/24 correct | 6288 completion tokens | 13s | truncated=0
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/tests.py toolcall 8091
+toolcall: [('multiply', '{"a": 27, "b": 43}')]
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/agentloop.py 8091
+== 1. thinking default ==
+  no kwargs                finish=stop   completion_tokens=  264 reasoning_chars=  193 content='of 1.20.)\n\nAnswer: 0.05 euro' (0.5s)
+  enable_thinking=true     finish=stop   completion_tokens=  264 reasoning_chars=  193 content='of 1.20.)\n\nAnswer: 0.05 euro' (0.5s)
+  enable_thinking=false    finish=stop   completion_tokens=  206 reasoning_chars=    0 content='e ball ✓.\n\nAnswer: 0.05 euro' (0.4s)
+== 2. tool loop, default kwargs ==
+  final after 3 steps, 3 tool calls: "omplete: order total 55 + 21 = 76, and Torino's sky is light rain.\n\nRESULT: 76, light rain" -> PASS
+  calls: [('lookup_order', {'order_id': 'ORD-42'}), ('add', {'a': 55, 'b': 21}), ('get_weather', {'city': 'Torino'})]
+  call sequence PASS (expected [('lookup_order', {'order_id': 'ORD-42'}), ('add', {'a': 55, 'b': 21}), ('get_weather', {'city': 'Torino'})])
+== 2. tool loop, enable_thinking=true ==
+  final after 3 steps, 3 tool calls: 'RESULT: 76, light rain' -> PASS
+  calls: [('lookup_order', {'order_id': 'ORD-42'}), ('add', {'a': 55, 'b': 21}), ('get_weather', {'city': 'Torino'})]
+  call sequence PASS (expected [('lookup_order', {'order_id': 'ORD-42'}), ('add', {'a': 55, 'b': 21}), ('get_weather', {'city': 'Torino'})])
+== 3. plain multi-turn chat ==
+  Q: Remember these three codes: ALPHA=17, BRAVO= A: 'OK' PASS
+  Q: What is BRAVO plus CHARLIE? Number only.     A: '64' PASS
+  Q: And ALPHA times 2? Number only.              A: '34' PASS
+  Q: Which code had value 23? Name only.          A: 'BRAVO' PASS
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/vision.py 8091
+  [thinking=False] PASS: 'Red, green, blue, yellow'
+  [thinking=True] PASS: 'Top-left: Red\nTop-right: Green\nBottom-left: Blue\nBottom-right: Yellow'
+  [thinking=False] PASS: 'The exact centre of the image contains the intersection point of the four colored squares, and the four colours are red, green, blue, and yellow.'
+  [thinking=False] FAIL: 'A solid, bright green color fills the entire frame, creating a uniform and vibrant visual field.'
+vision port 8091: 3/4 mention all four colours
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/needle.py 8091 250000 0.5
+Traceback (most recent call last):
+  File "~/PARA/Projects/local-ai/tools/flashnext-lane-tests/needle.py", line 28, in <module>
+    r = json.load(urllib.request.urlopen(urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json"}), timeout=3600))
+                  ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/gsm8k.py 8091 qwen4 200 1
+[qwen4] GSM8K first 200: 198/200 = 99.0% (+/- 1.4)  mean 279 completion tokens, 128 s wall, 0 cut by max_tokens, 0 request errors
+VRAM at end 23691 MiB
+server log error lines: 2
+stopped, VRAM 2059 MiB

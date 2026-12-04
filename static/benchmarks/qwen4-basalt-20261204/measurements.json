@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-04",
+  "hardware": "one RTX 5090 32 GB, 96 GB RAM",
+  "server": "Basalt, one slot, 262,144-token fp16 KV cache, 3072 MiB VRAM reserve, one request at a time",
+  "models": {
+    "qwen4-35b-a3b": {
+      "engine": "Basalt built from pull request #1263, commit 5612f23a",
+      "pack": "RadixArk/Qwen4-35B-A3B-NVFP4 at 7d83fac3, converted with the DFlash2 drafter added",
+      "drafter": "MTP",
+      "sampling_server_default": {"temperature": 1.0, "top_p": 0.95, "top_k": 20, "min_p": 0},
+      "load_seconds": 11.5,
+      "vram_gb_at_load": 23.7,
+      "decode_short_prompt_tps": 430.9,
+      "decode_short_prompt_sd": 3.7,
+      "fixtures_tps": {"conversation": 477.4, "prose": 414.6, "json": 617.0},
+      "long_prompt": {"tokens": 103913, "ttft_s": 7.0, "prefill_tps": 14900, "decode_tps": 380.6},
+      "needle": {"prompt_tokens": 251809, "found": true, "seconds": 17},
+      "gsm8k_first_200": {"passed": 198, "mean_completion_tokens": 279, "wall_s": 128},
+      "quiz_thinking_off": "30/30",
+      "word_problems_thinking_on": {"passed": "24/24", "completion_tokens": 6288, "seconds": 13},
+      "tools_and_chat": "all pass",
+      "vision": {"64x64": "3/4", "512x512": "4/4"}
+    },
+    "inkling-2-mini": {
+      "engine": "Basalt 0.6.2 release",
+      "pack": "Basalt default Inkling 2 Mini pack",
+      "drafter": "DSpark",
+      "load_seconds": 3.3,
+      "vram_gb_at_load": 21.2,
+      "decode_short_prompt_tps": 284.9,
+      "decode_short_prompt_sd": 3.2,
+      "fixtures_tps": {"conversation": 317.2, "prose": 291.0, "json": 637.7},
+      "long_prompt": {"tokens": 104019, "ttft_s": 7.8, "prefill_tps": 13400, "decode_tps": 217.4},
+      "needle": {"prompt_tokens": 260950, "found": true, "seconds": 34},
+      "gsm8k_first_200": {"passed": 195, "mean_completion_tokens": 545, "wall_s": 249},
+      "quiz_thinking_off": "29/30",
+      "word_problems_thinking_on": {"passed": "24/24", "completion_tokens": 6277, "seconds": 14},
+      "tools_and_chat": "all pass",
+      "vision": {"64x64": "4/4", "512x512": "4/4"}
+    }
+  },
+  "gsm8k_paired": {"both_right": 194, "only_qwen4": 4, "only_inkling": 1, "both_wrong": 1},
+  "drafter_ab_qwen4": {
+    "mtp": {"fixtures_tps": [477.4, 414.6, 617.0], "short_tps": 430.9, "after_104k_tps": 380.6,
+            "word_problems_s": 13, "gsm8k_60_s": 31, "gsm8k_60": "59/60"},
+    "dflash2": {"fixtures_tps": [396.4, 306.4, 450.4], "short_tps": 321.6, "after_104k_tps": 327.2,
+                "word_problems_s": 12, "gsm8k_60_s": 29, "gsm8k_60": "59/60"}
+  },
+  "power_limit_qwen4_live_service": {
+    "note": "Same service, same session, 600 W first and then 450 W. The earlier 450 W rows above ran on a separate trial server.",
+    "450": {"fixtures_tps": [474.4, 413.7, 614.2], "short_tps": 432.9, "short_sd": 4.4,
+            "long_ttft_s": 6.2, "long_prefill_tps": 16800, "long_decode_tps": 352.0,
+            "word_problems": "24/24, 13 s", "gsm8k_60": "59/60, 31 s",
+            "board_power_w": {"max": 457, "busy_mean": 426, "p95": 448}, "sm_clock_max_mhz": 2872, "temp_max_c": 65},
+    "600": {"fixtures_tps": [474.0, 409.5, 597.0], "short_tps": 424.6, "short_sd": 8.9,
+            "long_ttft_s": 5.8, "long_prefill_tps": 18000, "long_decode_tps": 352.2,
+            "word_problems": "24/24, 13 s", "gsm8k_60": "59/60, 31 s",
+            "board_power_w": {"max": 568, "busy_mean": 439, "p95": 544}, "sm_clock_max_mhz": 2887, "temp_max_c": 68}
+  }
+}

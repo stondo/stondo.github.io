@@ -1,0 +1,7 @@
+[pl600] conv :  474.0 tok/s decode (3 runs of 983-1059 tokens, temperature 0.6)
+[pl600] prose:  409.5 tok/s decode (3 runs of 1200-1200 tokens, temperature 0.6)
+[pl600] json :  597.0 tok/s decode (3 runs of 1200-1200 tokens, temperature 0.0)
+[pl600] short prompt: ttft 0.02 s, decode 424.6 tok/s (sd 8.9, 5 runs of 768-768 tokens, finish ['length'], usage in stream: yes)
+[pl600] long prompt (103913 tokens): first token after 5.8 s (18.0K tok/s prefill), then 352.2 tok/s decode over 900 tokens (2.6 s)
+[pl600] hardquiz: 24/24 correct | 6316 completion tokens | 13s | truncated=0
+[pl600] GSM8K first 60: 59/60 = 98.3% (+/- 3.2)  mean 256 completion tokens, 31 s wall, 0 cut by max_tokens, 0 request errors

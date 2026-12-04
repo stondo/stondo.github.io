@@ -1,0 +1,10 @@
+== needle 240000 (qwen4)
+port 8091 n~240000 pos=0.5: 251809 prompt tok, 17s, finish=stop
+  answer: 'NEEDLE-240000-50-XK47'
+  needle found: PASS  (expected NEEDLE-240000-50-XK47)
+== vision 512x512 (qwen4)
+  [thinking=False] PASS: 'Red, Green, Blue, Yellow'
+  [thinking=True] PASS: 'Top-left: red; Top-right: green; Bottom-left: blue; Bottom-right: yellow.'
+  [thinking=False] PASS: 'The exact centre of this image is where the four colored quadrants meet, and the four colours are red, green, blue, and yellow.'
+  [thinking=False] PASS: 'a square divided into four equal quadrants, each filled with a different solid color: red in the top-left, green in the top-right, blue in the bottom-left, and yellow in '
+vision port 8091: 4/4 mention all four colours

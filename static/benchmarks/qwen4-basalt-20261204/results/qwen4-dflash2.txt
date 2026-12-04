@@ -1,0 +1,15 @@
+== qwen4-dflash2 (cmp-qwen4-dflash2, ~/.local/share/basalt/basalt-qwen4-5612f23a) ready after 12 s, VRAM 24137 MiB
+{"status": "ok", "max_context": 262144, "model": "qwen4-35b-a3b", "images": true, "api_key": false, "loaded": true, "loading": false, "service": "basalt", "percent": null, "swap": null}
+[server] loaded   19.4GiB 6.4s  cuda0=18.9GiB ram=0.5GiB
+[server] kv       0.2/5.5GiB cuda0 elastic slots=1
+[server] slots    slots 1 × up to 262144 ctx, others queue
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/fixturebench.py 8091 qwen4-dflash2
+[qwen4-dflash2] conv :  396.4 tok/s decode (3 runs of 979-1137 tokens, temperature 0.6)
+[qwen4-dflash2] prose:  306.4 tok/s decode (3 runs of 843-1200 tokens, temperature 0.6)
+[qwen4-dflash2] json :  450.4 tok/s decode (3 runs of 1200-1200 tokens, temperature 0.0)
+---- python3 -I ~/PARA/Projects/local-ai/tools/flashnext-lane-tests/decodebench.py 8091 qwen4-dflash2 100000 5
+[qwen4-dflash2] short prompt: ttft 0.02 s, decode 321.6 tok/s (sd 8.9, 5 runs of 768-768 tokens, finish ['length'], usage in stream: yes)
+[qwen4-dflash2] long prompt (103913 tokens): first token after 6.2 s (16.8K tok/s prefill), then 327.2 tok/s decode over 900 tokens (2.8 s)
+VRAM at end 26341 MiB
+server log error lines: 0
+stopped, VRAM 2519 MiB
