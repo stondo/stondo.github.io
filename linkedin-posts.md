@@ -2,7 +2,7 @@
 
 ## Qwen4-35B-A3B on one RTX 5090: 8-bit experts halve the error against BF16, and my old pack was the worst of three (2026-12-12, image: static/qwen4-mxfp8-card.png)
 
-Draft, not published yet.
+Published: 2026-12-12, about 11:05 CET, with the card image. The post tool confirmed the post but returned no permalink. A read-back of the activity page found the post and its image but no URN yet (permalink pending).
 
 Eight days ago I picked a Qwen4 checkpoint for my RTX 5090 because a small test put it closest to the BF16 model. Today I measured it again on a larger test, and it came last.
 
