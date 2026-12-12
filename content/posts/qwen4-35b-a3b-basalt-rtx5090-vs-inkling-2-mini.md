@@ -35,6 +35,8 @@ keywords:
   - GSM8K
 ---
 
+*Update, 2026-12-12: on a larger quality suite the RadixArk pack chosen here scored worst of three packs, and I now run the MXFP8 pack with a 1M context. The measurements are in [a new post](/posts/qwen4-35b-a3b-mxfp8-quality-rtx5090/).*
+
 Qwen4-35B-A3B is a mixture-of-experts model with 35 billion parameters and 3
 billion of them active per token. It has 40 layers: 30 use gated delta-net and
 10 use sparse attention. It has 256 routed experts, an MTP layer, vision, a

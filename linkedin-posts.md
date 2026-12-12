@@ -1,5 +1,33 @@
 # LinkedIn posts
 
+## Qwen4-35B-A3B on one RTX 5090: 8-bit experts halve the error against BF16, and my old pack was the worst of three (2026-12-12, image: static/qwen4-mxfp8-card.png)
+
+Draft, not published yet.
+
+Eight days ago I picked a Qwen4 checkpoint for my RTX 5090 because a small test put it closest to the BF16 model. Today I measured it again on a larger test, and it came last.
+
+Basalt now ships Qwen4 in a release, with two ready packs and a public BF16 reference. I ran its quality suite on my card: 417 conversations and 205,459 scored positions.
+
+• MXFP8 experts: KL divergence 0.039, top-1 agreement 95.4%.
+• NVFP4 experts: 0.071 and 93.7%.
+• RadixArk NVFP4, my pack until today: 0.077 and 93.3%.
+
+The 8-bit pack has about half the error. It does not fit on a 32 GB card, so about a quarter of its experts run from RAM. That costs 20 to 35% of decode speed, and it still generates 300 to 660 tokens a second.
+
+Two lessons for me:
+
+• My first choice rested on 28 conversations with overlapping error bars. The bigger test reversed it.
+• GSM8K and my quizzes scored the two packs the same. A small task set did not show a difference that the KL divergence measured clearly.
+
+I also raised the context to one million tokens with an int8 cache. The model found a hidden code at 1,040,387 tokens. A needle test is easy, so I treat that as room for large inputs, not as proof of long reasoning.
+
+These are local measurements on one card.
+
+The tables, the method and the raw data:
+https://stondo.github.io/posts/qwen4-35b-a3b-mxfp8-quality-rtx5090/
+
+---
+
 ## Qwen4-35B-A3B on one RTX 5090 with Basalt: 50% faster than Inkling 2 Mini, and 600 W buys almost nothing (2026-12-04, image: static/qwen4-card.png)
 
 Published: 2026-12-04, about 12:54 CET, with the card image. The post tool confirmed the post but returned no permalink, and the activity page showed no URN for the new card yet (permalink pending).

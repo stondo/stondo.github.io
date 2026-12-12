@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "hardware": "one RTX 5090 (32 GB) at 450 W, 3072 MiB of VRAM reserved for the desktop",
+  "engine": "Basalt 0.7.3 release",
+  "quality_suite": {
+    "reference": "jesdga/basalt-quality-v2 at e14d1967, Qwen/Qwen4-35B-A3B BF16 via vLLM",
+    "conversations": 417, "rows": 205459, "max_context": 36864, "kv": "int8",
+    "packs": {
+      "mxfp8":  {"label": "MXFP8 experts, Q8_0 dense (published)", "kld_mean": 0.0390, "kld_se": 0.0020, "kld_p99": 0.652, "top1_pct": 95.36, "top1_se": 0.19, "ppl_ratio": 1.0119},
+      "nvfp4":  {"label": "NVFP4 experts (published)", "kld_mean": 0.0712, "kld_se": 0.0036, "kld_p99": 1.180, "top1_pct": 93.67, "top1_se": 0.25, "ppl_ratio": 1.0466},
+      "radix":  {"label": "RadixArk NVFP4 checkpoint, converted", "kld_mean": 0.0769, "kld_se": 0.0038, "kld_p99": 1.257, "top1_pct": 93.29, "top1_se": 0.26, "ppl_ratio": 1.0526}
+    }
+  },
+  "lane_tests_512k_int8": {
+    "mxfp8": {"conv_tps": 444.1, "prose_tps": 343.7, "json_tps": 664.3, "short_tps": 362.2, "long_prompt_tokens": 103913, "long_ttft_s": 4.8, "long_prefill_tps": 21500, "long_decode_tps": 301.0,
+              "quiz": "29/30", "hardquiz": "24/24", "gsm8k_first_200": 196, "tools_agent_chat_vision": "all pass",
+              "needles": {"251809": "pass, 13 s", "514676@0.25": "pass, 30 s", "514676@0.5": "pass, 30 s", "514676@0.75": "pass, 29 s"},
+              "loaded_gib": {"vram": 25.3, "ram": 8.5}, "experts_in_vram_pct": 74},
+    "nvfp4": {"conv_tps": 548.5, "prose_tps": 418.4, "json_tps": 945.7, "short_tps": 443.8, "long_prompt_tokens": 103913, "long_ttft_s": 3.5, "long_prefill_tps": 30100, "long_decode_tps": 457.2,
+              "quiz": "29/30", "hardquiz": "24/24", "gsm8k_first_200": 197, "tools_agent_chat_vision": "all pass",
+              "needles": {"251809": "pass, 9 s", "514676@0.25": "pass, 23 s", "514676@0.5": "pass, 23 s", "514676@0.75": "pass, 22 s"},
+              "loaded_gib": {"vram": 19.1, "ram": 0.5}, "experts_in_vram_pct": 100}
+  },
+  "mxfp8_1m_ceiling": {"short_tps_before": 360.0, "needle_tokens": 1040387, "needle": "pass", "prompt_read_s": 71, "short_tps_after": 353.0, "kv_borrowed_gib": 11.7}
+}
