@@ -1,5 +1,33 @@
 # LinkedIn posts
 
+## ERNIE 5.5 Flash on two RTX PRO 6000 with Flare: GLM-5.3-Flash out, 1.8x the throughput at eight requests (2026-12-19, image: static/ernie55-card.png)
+
+Published: 2026-12-19, about 11:35 CET, with the card image. The post tool reached LinkedIn but the client script failed while reading the reply. A read-back of the activity page found the post once, with its image, and no URN (permalink pending).
+
+On December 11 I replaced GLM-5.3-Flash on my two RTX PRO 6000 Max-Q cards with Baidu's ERNIE 5.5 Flash Preview. It is a 280B MoE with 14B active parameters. It scores 31 on the Artificial Analysis index, against 28 for GLM-5.3-Flash.
+
+Getting it to run took two detours.
+
+• No published NVIDIA Flare image could load the package. The parsers for ERNIE's XML thinking and tool calls sit in a pull request that is still open. I built the engine from that pull request and two others.
+• Flare's PCIe checks asked for relaxed ordering. On my AM5 board that made every tensor-parallel request fail. The driver now runs with no options, and Flare skips its checks.
+
+Then I ran the same speed script as for GLM, on the same cards:
+
+• 1 request: 179 against 175 tok/s.
+• 4 requests: 471 against 392 tok/s.
+• 8 requests: 701 against 399 tok/s.
+
+With thinking off, code decodes at 370 to 382 tok/s and prose at 176 to 185. Sixteen code requests give 1,180 tok/s in total. A 43,640-token prompt returns its first token after 4 s.
+
+One small lesson: one of my clients had ERNIE set to low effort. That client sent no effort at all, so the model ran at its default, high, the whole time.
+
+The quality claim rests on Baidu's training format and the vendor index. I did not measure quality on my cards. These are local speed tests, one or two runs each.
+
+The build, the PCIe errors, the tables and the scripts:
+https://stondo.github.io/posts/ernie-5.5-flash-two-rtx-pro-6000-flare/
+
+---
+
 ## Qwen4-35B-A3B on one RTX 5090: 8-bit experts halve the error against BF16, and my old pack was the worst of three (2026-12-12, image: static/qwen4-mxfp8-card.png)
 
 Published: 2026-12-12, about 11:05 CET, with the card image. The post tool confirmed the post but returned no permalink. A read-back of the activity page found the post with its image: https://www.linkedin.com/feed/update/urn:li:activity:7537457492923129856/
