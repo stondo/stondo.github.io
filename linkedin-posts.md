@@ -2,11 +2,11 @@
 
 ## DeepSeek-V4.1-Flash-1214 on two RTX PRO 6000 with Flare: third try, and it replaces ERNIE 5.5 (2026-12-19, image: static/dsv41-1214-card.png)
 
-Not published yet.
+Published: 2026-12-19, about 13:05 CET, with the card image. The post tool confirmed the post but returned no URN. A read-back of the activity page found the post once, with its image (permalink pending).
 
 This morning I wrote about ERNIE 5.5 Flash as the main model on my two RTX PRO 6000 Max-Q cards. By lunch DeepSeek-V4.1-Flash-1214 replaced it.
 
-It was my third try with this model on these cards. In September and November it decoded at 94 to 133 tok/s, and a smaller, faster model stayed in charge. Two things changed. DeepSeek released the 1214 checkpoint, which scores 41 on the Artificial Analysis index at max effort, against 31 for ERNIE. And local-inference-lab published a 2.35-bit TrellisMX package for NVIDIA Flare.
+It was my third try with this model on these cards. In September and November it decoded at 94 to 133 tok/s, and another model stayed in charge. Two things changed. DeepSeek released the 1214 checkpoint, which scores 41 on the Artificial Analysis index at max effort, against 31 for ERNIE. And local-inference-lab published a 2.35-bit TrellisMX package for NVIDIA Flare.
 
 The first start failed with "Cannot allocate memory". Flare reads the Engram tables from disk with io_uring, which needs locked memory, and my systemd user manager allowed 8 MiB. One drop-in with LimitMEMLOCK=infinity fixed it.
 
