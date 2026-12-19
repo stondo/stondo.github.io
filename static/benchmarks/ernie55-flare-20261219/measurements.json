@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "hardware": "two RTX PRO 6000 Blackwell Max-Q (96 GB each, sm_120) at 325 W, tensor parallel 2, no NVLink",
+  "model": "baidu/ERNIE-5.5-Flash-Preview (280B total, 14B active, text only, 1M context)",
+  "package": "local-inference-lab/ERNIE-5.5-Flash-Preview-FLARE, revision gb202 (MXFP4 experts with CSF scales, FP8/MXFP8 dense, NVFP4 DSpark head, 156 GiB)",
+  "engine": "NVIDIA Flare built from 2fe05e1 + PRs #500, #498, #499 (PR #500 still open on 2026-12-19)",
+  "flags": "--gpus 0,1 --max-concurrency 16 --mtp-draft-tokens 7 --mtp-adaptive-verification --mtp-max-verification-token-budget 128 --mtp-adaptive-verification-alpha 0.6 --scheduler-policy balanced --prefix-cache-memory 64G --kv-cache-limit memory --bypass-performance-check",
+  "loaded": {"weights_gib_per_gpu": 79.81, "kv_cache_gib_per_gpu": 14.56, "kv_tokens": 2493440},
+  "power_draw_w_during_tests": [320.02, 322.93],
+  "speed_test_256_tokens": {
+    "script": "LANE_MODEL=ERNIE-5.5-Flash-Preview python3 speed.py speed PORT",
+    "method": "same heap-vs-pairing-heap prompt, max_tokens 256, temperature 0.7, thinking at the server default (on, effort high), 2 x C requests per level, one warmup",
+    "ernie55": {"run1": {"1": 178.8, "2": 303.1, "4": 470.7, "8": 701.2}, "run2": {"1": 200.5, "2": 305.5, "4": 473.3, "8": 725.0}},
+    "glm53_flash_2026_11_28": {"1": 175, "2": 277, "4": 392, "8": 399, "note": "same script on the same cards, SGLang build ormandj v0.6.1, four requests at a time"}
+  },
+  "concurrency_700_tokens_thinking_off": {
+    "script": "concurrency.py",
+    "code": {"1": {"total": 339, "per_stream": 339}, "4": {"total": 599, "per_stream": 150}, "8": {"total": 914, "per_stream": 114}, "16": {"total": 1180, "per_stream": 74}},
+    "prose": {"1": {"total": 165, "per_stream": 165}, "4": {"total": 415, "per_stream": 104}, "8": {"total": 564, "per_stream": 71}, "16": {"total": 743, "per_stream": 46}}
+  },
+  "smoke": {
+    "script": "smoke.py",
+    "exact_answers_thinking_on": {"run1": "4/4", "run2": "4/4"},
+    "decode_thinking_off": {"prose_tps": [176, 185], "code_tps": [370, 382]},
+    "prefill": {"prompt_tokens": 43640, "ttft_s": [4.05, 3.99], "tps": [10786, 10936], "answer": "2399 (correct)"}
+  },
+  "toolcall_forced": "multiply {\"a\":27,\"b\":43}",
+  "publisher_numbers_2x_rtx_pro_6000": {"cold_prefill_tps": 15000, "c1_coding_avg_tps": 346, "c1_coding_peak_tps": 562, "c16_aggregate_tps": 1340, "note": "from the package README, PCIe relaxed ordering on"},
+  "artificial_analysis_index_v5_0_2": {"ERNIE-5.5-Flash-Preview": 31, "GLM-5.3-Flash": 28, "Qwen4-35B-A3B": 25}
+}
