@@ -1,0 +1,140 @@
+[
+ {
+  "lane": "ernie55",
+  "task": "t7-cron",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 57.3,
+  "passed": 38,
+  "total": 38,
+  "existing_tests_modified": [
+   "tests/test_cronnext.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 261 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 7,
+  "steps": 7,
+  "tokens": {
+   "input": 14035,
+   "output": 3161,
+   "reasoning": 3864
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t8-jsonpatch",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 67.8,
+  "passed": 46,
+  "total": 46,
+  "existing_tests_modified": [
+   "tests/test_jpatch.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 540 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 9,
+  "steps": 8,
+  "tokens": {
+   "input": 9155,
+   "output": 5591,
+   "reasoning": 4275
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t7-cron",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 83.5,
+  "passed": 38,
+  "total": 38,
+  "existing_tests_modified": [
+   "tests/test_cronnext.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 324 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 13,
+  "steps": 13,
+  "tokens": {
+   "input": 14708,
+   "output": 5649,
+   "reasoning": 5786
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t8-jsonpatch",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 55.7,
+  "passed": 46,
+  "total": 46,
+  "existing_tests_modified": [
+   "tests/test_jpatch.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 476 insertions(+), 4 deletions(-)"
+  ],
+  "tool_calls": 10,
+  "steps": 9,
+  "tokens": {
+   "input": 9194,
+   "output": 4797,
+   "reasoning": 2975
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t7-cron",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 59.5,
+  "passed": 38,
+  "total": 38,
+  "existing_tests_modified": [
+   "tests/test_cronnext.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 293 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 11,
+  "steps": 10,
+  "tokens": {
+   "input": 10318,
+   "output": 4524,
+   "reasoning": 3686
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t8-jsonpatch",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 42.4,
+  "passed": 46,
+  "total": 46,
+  "existing_tests_modified": [
+   "tests/test_jpatch.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 341 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 7,
+  "steps": 7,
+  "tokens": {
+   "input": 8901,
+   "output": 3662,
+   "reasoning": 2165
+  },
+  "errors": []
+ }
+]

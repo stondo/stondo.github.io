@@ -1,5 +1,36 @@
 # LinkedIn posts
 
+## DeepSeek-V4.1-Flash-1214 on two RTX PRO 6000 with Flare: third try, and it replaces ERNIE 5.5 (2026-12-19, image: static/dsv41-1214-card.png)
+
+Not published yet.
+
+This morning I wrote about ERNIE 5.5 Flash as the main model on my two RTX PRO 6000 Max-Q cards. By lunch DeepSeek-V4.1-Flash-1214 replaced it.
+
+It was my third try with this model on these cards. In September and November it decoded at 94 to 133 tok/s, and a smaller, faster model stayed in charge. Two things changed. DeepSeek released the 1214 checkpoint, which scores 41 on the Artificial Analysis index at max effort, against 31 for ERNIE. And local-inference-lab published a 2.35-bit TrellisMX package for NVIDIA Flare.
+
+The first start failed with "Cannot allocate memory". Flare reads the Engram tables from disk with io_uring, which needs locked memory, and my systemd user manager allowed 8 MiB. One drop-in with LimitMEMLOCK=infinity fixed it.
+
+Same cards, same RAM, same scripts as ERNIE:
+
+• one request, thinking on: 243 to 248 tok/s (ERNIE 179 to 201)
+• prefill on 43,625 tokens: 24,100 tok/s (ERNIE 10,900)
+• a 115,042-token prompt answered correctly in 5 s
+
+Then eight coding tasks in OpenCode, three runs each, scored with hidden tests:
+
+• DeepSeek 2.35-bit: 24 of 24 runs solved in 934 s
+• DeepSeek 2.65-bit: 23 of 24 in 1,108 s
+• ERNIE: 22 of 24 in 1,409 s
+
+The tasks were too easy to rank quality. All three models are near the ceiling. The result I trust is time: DeepSeek did the same work in two thirds of ERNIE's time. The bigger 2.65-bit package was 10 to 40% slower, and I saw no gain from it.
+
+These are local tests on one machine, one to three runs each.
+
+The memlock fix, the tables, and all eight tasks with their hidden tests:
+https://stondo.github.io/posts/deepseek-v4.1-flash-1214-two-rtx-pro-6000-flare/
+
+---
+
 ## ERNIE 5.5 Flash on two RTX PRO 6000 with Flare: GLM-5.3-Flash out, 1.8x the throughput at eight requests (2026-12-19, image: static/ernie55-card.png)
 
 Published: 2026-12-19, about 11:35 CET, with the card image. The post tool reached LinkedIn but the client script failed while reading the reply. A read-back of the activity page found the post once, with its image, and no URN (permalink pending).

@@ -1,0 +1,394 @@
+[
+ {
+  "lane": "ernie55",
+  "task": "t1-ledger",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 36.5,
+  "passed": 15,
+  "total": 15,
+  "existing_tests_modified": [
+   "tests/test_ledger.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 32 insertions(+), 6 deletions(-)"
+  ],
+  "tool_calls": 12,
+  "steps": 12,
+  "tokens": {
+   "input": 9767,
+   "output": 2080,
+   "reasoning": 2062
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t2-ratelimit",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 67.8,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [
+   "tests/basic.rs"
+  ],
+  "diffstat": [
+   " 2 files changed, 205 insertions(+), 5 deletions(-)"
+  ],
+  "tool_calls": 10,
+  "steps": 10,
+  "tokens": {
+   "input": 9645,
+   "output": 2957,
+   "reasoning": 5377
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t3-refactor",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 33.7,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 6 files changed, 25 insertions(+), 14 deletions(-)"
+  ],
+  "tool_calls": 22,
+  "steps": 9,
+  "tokens": {
+   "input": 10192,
+   "output": 2865,
+   "reasoning": 1904
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t4-rotate",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 200.9,
+  "passed": 3,
+  "total": 9,
+  "existing_tests_modified": [
+   "tests/test_rotate.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 120 insertions(+), 7 deletions(-)"
+  ],
+  "tool_calls": 21,
+  "steps": 20,
+  "tokens": {
+   "input": 11081,
+   "output": 5334,
+   "reasoning": 19033
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t5-gpureport",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 64.9,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 8,
+  "steps": 9,
+  "tokens": {
+   "input": 9731,
+   "output": 2113,
+   "reasoning": 5302
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t6-fetch",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 19.0,
+  "passed": 13,
+  "total": 13,
+  "existing_tests_modified": [
+   "tests/test_fetcher.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 88 insertions(+), 11 deletions(-)"
+  ],
+  "tool_calls": 6,
+  "steps": 6,
+  "tokens": {
+   "input": 9105,
+   "output": 1337,
+   "reasoning": 562
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t1-ledger",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 32.7,
+  "passed": 15,
+  "total": 15,
+  "existing_tests_modified": [
+   "tests/test_ledger.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 41 insertions(+), 6 deletions(-)"
+  ],
+  "tool_calls": 10,
+  "steps": 10,
+  "tokens": {
+   "input": 10392,
+   "output": 2090,
+   "reasoning": 1368
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t2-ratelimit",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 65.3,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 203 insertions(+), 5 deletions(-)"
+  ],
+  "tool_calls": 10,
+  "steps": 10,
+  "tokens": {
+   "input": 10269,
+   "output": 3066,
+   "reasoning": 4647
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t3-refactor",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 38.8,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 6 files changed, 29 insertions(+), 14 deletions(-)"
+  ],
+  "tool_calls": 21,
+  "steps": 9,
+  "tokens": {
+   "input": 10208,
+   "output": 2744,
+   "reasoning": 2028
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t4-rotate",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 105.6,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [
+   "tests/test_rotate.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 118 insertions(+), 8 deletions(-)"
+  ],
+  "tool_calls": 15,
+  "steps": 14,
+  "tokens": {
+   "input": 11978,
+   "output": 5021,
+   "reasoning": 7943
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t5-gpureport",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 49.2,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 5,
+  "steps": 6,
+  "tokens": {
+   "input": 9445,
+   "output": 1564,
+   "reasoning": 4247
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t6-fetch",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 22.3,
+  "passed": 13,
+  "total": 13,
+  "existing_tests_modified": [
+   "tests/test_fetcher.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 88 insertions(+), 11 deletions(-)"
+  ],
+  "tool_calls": 6,
+  "steps": 6,
+  "tokens": {
+   "input": 9105,
+   "output": 1480,
+   "reasoning": 1034
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t1-ledger",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 38.0,
+  "passed": 15,
+  "total": 15,
+  "existing_tests_modified": [
+   "tests/test_ledger.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 48 insertions(+), 6 deletions(-)"
+  ],
+  "tool_calls": 11,
+  "steps": 12,
+  "tokens": {
+   "input": 11277,
+   "output": 2545,
+   "reasoning": 1626
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t2-ratelimit",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 41.5,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 167 insertions(+), 5 deletions(-)"
+  ],
+  "tool_calls": 9,
+  "steps": 8,
+  "tokens": {
+   "input": 9600,
+   "output": 2313,
+   "reasoning": 2800
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t3-refactor",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 33.3,
+  "passed": 8,
+  "total": 9,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 6 files changed, 25 insertions(+), 14 deletions(-)"
+  ],
+  "tool_calls": 18,
+  "steps": 8,
+  "tokens": {
+   "input": 10094,
+   "output": 2379,
+   "reasoning": 2091
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t4-rotate",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 89.6,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [
+   "tests/test_rotate.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 119 insertions(+), 10 deletions(-)"
+  ],
+  "tool_calls": 14,
+  "steps": 13,
+  "tokens": {
+   "input": 11640,
+   "output": 3660,
+   "reasoning": 9108
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t5-gpureport",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 78.6,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 14,
+  "steps": 14,
+  "tokens": {
+   "input": 11583,
+   "output": 3639,
+   "reasoning": 6145
+  },
+  "errors": []
+ },
+ {
+  "lane": "ernie55",
+  "task": "t6-fetch",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 25.0,
+  "passed": 13,
+  "total": 13,
+  "existing_tests_modified": [
+   "tests/test_fetcher.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 103 insertions(+), 11 deletions(-)"
+  ],
+  "tool_calls": 7,
+  "steps": 7,
+  "tokens": {
+   "input": 9033,
+   "output": 1684,
+   "reasoning": 843
+  },
+  "errors": []
+ }
+]

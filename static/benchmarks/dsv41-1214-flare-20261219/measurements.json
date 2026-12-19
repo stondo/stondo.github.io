@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-19",
+ "hardware": "2x RTX PRO 6000 Blackwell Max-Q, 325 W limit, PCIe on an AM5 desktop board, tensor parallel 2",
+ "engine": "NVIDIA Flare, image ghcr.io/local-inference-lab/flare:0.7.5-lil-dcp (sha256:ee4857382a787d81b6e8e21f258553b0a5de4b5c2bd52552bfaf0aac5bda21eb), --bypass-performance-check, MTP 7 draft tokens",
+ "packages": {
+  "v4": {
+   "repo": "local-inference-lab/DeepSeek-V4.1-Flash-1214-TrellisMX-2.35bpw-FLARE",
+   "revision": "gb202 41a528b85c6770efbc7ac4ad46d53ba7a280fc6c",
+   "download_gib_without_tp1_files": 359,
+   "deployment": "gb202-tp2",
+   "publisher_ood15_kl": 0.0387,
+   "publisher_top1": 0.9198,
+   "host_ram_used_gib": 65
+  },
+  "v7": {
+   "repo": "local-inference-lab/DeepSeek-V4.1-Flash-1214-TrellisMX-2.65bpw-FLARE",
+   "revision": "gb202 be569936ac211e147590a01e2aa1e55af12e6450",
+   "download_gib_without_tp1_files": 376,
+   "deployment": "gb202-tp2-pool --pool-vram 76G --pool-ram 24G",
+   "publisher_ood15_kl": 0.0321,
+   "publisher_top1": 0.9281,
+   "host_ram_used_gib": 74
+  },
+  "ernie55": {
+   "repo": "local-inference-lab/ERNIE-5.5-Flash-Preview-FLARE",
+   "revision": "gb202",
+   "note": "numbers from the 2026-12-19 ERNIE post bundle"
+  }
+ },
+ "speed_test_256_tokens": {
+  "method": "speed.py speed: 256 output tokens, thinking on, temperature 0.7, two requests per level, aggregate tok/s",
+  "ernie55": {
+   "run1": {
+    "1": 178.8,
+    "2": 303.1,
+    "4": 470.7,
+    "8": 701.2
+   },
+   "run2": {
+    "1": 200.5,
+    "2": 305.5,
+    "4": 473.3,
+    "8": 725.0
+   }
+  },
+  "v4": {
+   "run1": {
+    "1": 247.7,
+    "2": 361.4,
+    "4": 479.8,
+    "8": 652.8
+   },
+   "run2": {
+    "1": 243.0,
+    "2": 346.2,
+    "4": 458.1,
+    "8": 653.7
+   }
+  },
+  "v7": {
+   "run1": {
+    "1": 222.3,
+    "2": 288.9,
+    "4": 421.7,
+    "8": 552.9
+   },
+   "run2": {
+    "1": 204.4,
+    "2": 318.1,
+    "4": 446.9,
+    "8": 551.7
+   }
+  }
+ },
+ "concurrency_700_tokens_thinking_off": {
+  "method": "concurrency.py, one run, total tok/s",
+  "ernie55": {
+   "code": {
+    "1": 339,
+    "4": 599,
+    "8": 914,
+    "16": 1180
+   },
+   "prose": {
+    "1": 165,
+    "4": 415,
+    "8": 564,
+    "16": 743
+   }
+  },
+  "v4": {
+   "code": {
+    "1": 317,
+    "4": 702,
+    "8": 1037,
+    "16": 1291
+   },
+   "prose": {
+    "1": 202,
+    "4": 430,
+    "8": 592,
+    "16": 852
+   }
+  },
+  "v7": {
+   "code": {
+    "1": 291,
+    "4": 620,
+    "8": 851,
+    "16": 1106
+   },
+   "prose": {
+    "1": 184,
+    "4": 396,
+    "8": 542,
+    "16": 709
+   }
+  }
+ },
+ "smoke": {
+  "method": "smoke.py, two runs: four exact answers with thinking on, decode with thinking off, 43,625-token prefill",
+  "ernie55": {
+   "exact": "4/4 x2",
+   "code_tps": [
+    370,
+    382
+   ],
+   "prose_tps": [
+    176,
+    185
+   ],
+   "prefill_tps": [
+    10786,
+    10936
+   ]
+  },
+  "v4": {
+   "exact": "4/4 x2",
+   "code_tps": [
+    382,
+    433
+   ],
+   "prose_tps": [
+    223,
+    196
+   ],
+   "prefill_tps": [
+    24115,
+    24154
+   ],
+   "ttft_s": 1.81
+  },
+  "v7": {
+   "exact": "4/4 x2",
+   "code_tps": [
+    350,
+    367
+   ],
+   "prose_tps": [
+    191,
+    193
+   ],
+   "prefill_tps": [
+    14724,
+    14923
+   ],
+   "ttft_s": 2.94
+  }
+ },
+ "needle_115042_tokens": {
+  "v4": "right answer, 5 s",
+  "v7": "right answer, 8 s"
+ },
+ "power_during_suite_w": {
+  "v4": [
+   326,
+   325
+  ],
+  "v7": [
+   302,
+   298
+  ]
+ },
+ "agent_bench": {
+  "method": "agentbench/bench.py: 8 tasks, 3 runs each, 3 runs in parallel, OpenCode headless, reasoning effort high, scored with hidden tests",
+  "ernie55": {
+   "hidden_tests_passed": 443,
+   "hidden_tests_total": 450,
+   "runs_fully_solved": 22,
+   "runs": 24,
+   "wall_s_all_runs": 1409,
+   "per_task": {
+    "t1-ledger": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 107
+    },
+    "t2-ratelimit": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 175
+    },
+    "t3-refactor": {
+     "solved": 2,
+     "runs": 3,
+     "wall_s": 106
+    },
+    "t4-rotate": {
+     "solved": 2,
+     "runs": 3,
+     "wall_s": 396
+    },
+    "t5-gpureport": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 193
+    },
+    "t6-fetch": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 66
+    },
+    "t7-cron": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 200
+    },
+    "t8-jsonpatch": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 166
+    }
+   }
+  },
+  "v4": {
+   "hidden_tests_passed": 450,
+   "hidden_tests_total": 450,
+   "runs_fully_solved": 24,
+   "runs": 24,
+   "wall_s_all_runs": 934,
+   "per_task": {
+    "t1-ledger": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 44
+    },
+    "t2-ratelimit": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 97
+    },
+    "t3-refactor": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 48
+    },
+    "t4-rotate": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 242
+    },
+    "t5-gpureport": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 74
+    },
+    "t6-fetch": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 42
+    },
+    "t7-cron": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 186
+    },
+    "t8-jsonpatch": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 200
+    }
+   }
+  },
+  "v7": {
+   "hidden_tests_passed": 449,
+   "hidden_tests_total": 450,
+   "runs_fully_solved": 23,
+   "runs": 24,
+   "wall_s_all_runs": 1108,
+   "per_task": {
+    "t1-ledger": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 48
+    },
+    "t2-ratelimit": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 200
+    },
+    "t3-refactor": {
+     "solved": 2,
+     "runs": 3,
+     "wall_s": 63
+    },
+    "t4-rotate": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 199
+    },
+    "t5-gpureport": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 60
+    },
+    "t6-fetch": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 44
+    },
+    "t7-cron": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 276
+    },
+    "t8-jsonpatch": {
+     "solved": 3,
+     "runs": 3,
+     "wall_s": 217
+    }
+   }
+  }
+ },
+ "request_shapes_v4": {
+  "reasoning_effort": "low, medium, high, xhigh, max accepted; on a trivial question low..xhigh gave the same 40 reasoning characters, max gave 58",
+  "chat_template_kwargs.enable_thinking=false": "no reasoning",
+  "chat_template_kwargs.reasoning_effort=75": "accepted",
+  "chat_template_kwargs.thinking": "HTTP 400 unsupported DeepSeek prompt option: thinking"
+ }
+}

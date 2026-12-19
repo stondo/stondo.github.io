@@ -1,0 +1,3 @@
+index, name, memory.used [MiB], memory.total [MiB], power.draw [W], power.limit [W], temperature.gpu, utilization.gpu [%]
+0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 90112 MiB, 97887 MiB, 301.42 W, 325.00 W, 71, 98 %
+1, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 89980 MiB, 97887 MiB, 298.07 W, 325.00 W, 69, 97 %

@@ -1,0 +1,23 @@
+2026-12-18T03:00:01Z rotate: dir=/var/log/router base=app keep=10
+2026-12-18T03:00:01Z rotate: found app.log.1 app.log.10 app.log.11.gz app.log.2 app.log.3 app.log.4 app.log.5 app.log.6 app.log.7 app.log.8 app.log.9
+2026-12-18T03:00:01Z rotate: app.log.9 -> app.log.10
+2026-12-18T03:00:01Z rotate: app.log.8 -> app.log.9
+2026-12-18T03:00:01Z rotate: app.log.7 -> app.log.8
+2026-12-18T03:00:01Z rotate: app.log.6 -> app.log.7
+2026-12-18T03:00:01Z rotate: app.log.5 -> app.log.6
+2026-12-18T03:00:01Z rotate: app.log.4 -> app.log.5
+2026-12-18T03:00:01Z rotate: app.log.3 -> app.log.4
+2026-12-18T03:00:01Z rotate: app.log.2 -> app.log.3
+2026-12-18T03:00:01Z rotate: app.log.11.gz -> app.log.12.gz
+2026-12-18T03:00:01Z rotate: app.log.10 -> app.log.11
+2026-12-18T03:00:01Z rotate: app.log.1 -> app.log.2
+2026-12-18T03:00:01Z rotate: app.log -> app.log.1
+2026-12-18T03:00:01Z rotate: delete app.log.8 app.log.9
+2026-12-18T03:00:02Z oncall: app.log.9 had yesterday's 502 spike and it is gone. app.log.11 and app.log.12.gz (weeks old) are still there.
+2026-12-18T03:00:02Z oncall: also the original app.log.9 overwrote app.log.10 before app.log.10 was moved, so one day of logs is lost entirely.
+2026-12-18T03:05:44Z rotate: dir=/var/log/router base=app-audit keep=3
+2026-12-18T03:05:44Z rotate: ERROR Traceback (most recent call last):
+  File "rotate.py", line 18, in rotate
+    n = int(name.split(".")[2])
+ValueError: invalid literal for int() with base 10: 'log'
+2026-12-18T03:05:44Z oncall: dir also has app-audit.log.1 and app.log.1; base "app-audit" crashed, and earlier runs with base "app" also matched app.log.* only by luck.
