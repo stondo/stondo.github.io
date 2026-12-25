@@ -2,7 +2,7 @@
 
 ## DeepSeek-V4.1-Flash-1214 PAIR8K on two RTX PRO 6000: same speed for one request, up to 33% more for sixteen (2026-12-25, image: static/dsv41-pair8k-card.png)
 
-Published: pending.
+Published: 2026-12-25, about 14:15 CET, with the card image. The post tool confirmed the post but returned no URN. A read-back of the activity page found the post once, with its image: https://www.linkedin.com/feed/update/urn:li:activity:7542211082971574273/
 
 This morning local-inference-lab published a new package of DeepSeek-V4.1-Flash-1214 for two RTX PRO 6000: PAIR8K, 2.60 bits per weight. The model card claims a 27% lower KL divergence than the 2.35-bit package I run, about 31,800 tok/s prefill, and 45% more throughput with sixteen requests.
 
@@ -32,7 +32,7 @@ https://stondo.github.io/posts/deepseek-v4.1-flash-1214-pair8k-two-rtx-pro-6000/
 
 ## Muse Glimmer 1.5 on one RTX 5090 with Basalt: a 30B dense model replaces Qwen4, and two of my fixes are in the release (2026-12-25, image: static/glimmer-card.png)
 
-Published: pending.
+Published: 2026-12-25, about 14:10 CET, with the card image. The post tool confirmed the post but returned no URN. A read-back of the activity page found the post once, with its image: https://www.linkedin.com/feed/update/urn:li:activity:7542210725998399488/
 
 On December 21 I replaced Qwen4-35B-A3B on my RTX 5090 with Meta's Muse Glimmer 1.5 30B. It is a dense model, and it scores 31 on the Artificial Analysis index against 24 for Qwen4.
 
