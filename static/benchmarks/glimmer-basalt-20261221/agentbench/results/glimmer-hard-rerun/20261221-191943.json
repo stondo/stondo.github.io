@@ -1,0 +1,23 @@
+[
+ {
+  "lane": "glimmer",
+  "task": "t9-commonmark",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 546.7,
+  "passed": 652,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 1269 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 101,
+  "steps": 99,
+  "tokens": {
+   "input": 77164,
+   "output": 33016,
+   "reasoning": 45735
+  },
+  "errors": []
+ }
+]

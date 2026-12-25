@@ -1,0 +1,84 @@
+[
+ {
+  "lane": "qwen4",
+  "task": "t9-commonmark",
+  "run": 1,
+  "rc": "timeout",
+  "wall_s": 2700.0,
+  "passed": 633,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 1817 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 327,
+  "steps": 279,
+  "tokens": {
+   "input": 1261813,
+   "output": 84596,
+   "reasoning": 846783
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t9-commonmark",
+  "run": 2,
+  "rc": 143,
+  "wall_s": 929.0,
+  "passed": 0,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 96,
+  "steps": 69,
+  "tokens": {
+   "input": 431346,
+   "output": 15870,
+   "reasoning": 287443
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t9-commonmark",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 2295.8,
+  "passed": 652,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 2651 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 231,
+  "steps": 222,
+  "tokens": {
+   "input": 1046494,
+   "output": 98410,
+   "reasoning": 707995
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t9-commonmark",
+  "run": 4,
+  "rc": "timeout",
+  "wall_s": 2700.0,
+  "passed": 639,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 1718 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 386,
+  "steps": 360,
+  "tokens": {
+   "input": 1306757,
+   "output": 97155,
+   "reasoning": 810455
+  },
+  "errors": []
+ }
+]

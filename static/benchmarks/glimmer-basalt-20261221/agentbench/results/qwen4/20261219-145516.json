@@ -1,0 +1,530 @@
+[
+ {
+  "lane": "qwen4",
+  "task": "t1-ledger",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 24.4,
+  "passed": 15,
+  "total": 15,
+  "existing_tests_modified": [
+   "tests/test_ledger.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 57 insertions(+), 8 deletions(-)"
+  ],
+  "tool_calls": 10,
+  "steps": 10,
+  "tokens": {
+   "input": 11315,
+   "output": 3073,
+   "reasoning": 7183
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t2-ratelimit",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 199.9,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 226 insertions(+), 5 deletions(-)"
+  ],
+  "tool_calls": 40,
+  "steps": 36,
+  "tokens": {
+   "input": 14687,
+   "output": 12769,
+   "reasoning": 74418
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t3-refactor",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 42.2,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 6 files changed, 25 insertions(+), 14 deletions(-)"
+  ],
+  "tool_calls": 34,
+  "steps": 18,
+  "tokens": {
+   "input": 13943,
+   "output": 4928,
+   "reasoning": 7358
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t4-rotate",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 133.9,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [
+   "tests/test_rotate.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 140 insertions(+), 11 deletions(-)"
+  ],
+  "tool_calls": 9,
+  "steps": 9,
+  "tokens": {
+   "input": 11221,
+   "output": 4230,
+   "reasoning": 20255
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t5-gpureport",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 57.3,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 10,
+  "steps": 11,
+  "tokens": {
+   "input": 10208,
+   "output": 3668,
+   "reasoning": 8347
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t6-fetch",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 86.6,
+  "passed": 13,
+  "total": 13,
+  "existing_tests_modified": [
+   "tests/test_fetcher.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 168 insertions(+), 12 deletions(-)"
+  ],
+  "tool_calls": 11,
+  "steps": 10,
+  "tokens": {
+   "input": 10118,
+   "output": 2655,
+   "reasoning": 17291
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t7-cron",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 145.0,
+  "passed": 38,
+  "total": 38,
+  "existing_tests_modified": [
+   "tests/test_cronnext.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 346 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 13,
+  "steps": 11,
+  "tokens": {
+   "input": 10825,
+   "output": 8091,
+   "reasoning": 28294
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t8-jsonpatch",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 117.9,
+  "passed": 46,
+  "total": 46,
+  "existing_tests_modified": [
+   "tests/test_jpatch.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 980 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 20,
+  "steps": 18,
+  "tokens": {
+   "input": 33398,
+   "output": 12844,
+   "reasoning": 34401
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t1-ledger",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 34.5,
+  "passed": 15,
+  "total": 15,
+  "existing_tests_modified": [
+   "tests/test_ledger.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 50 insertions(+), 7 deletions(-)"
+  ],
+  "tool_calls": 18,
+  "steps": 11,
+  "tokens": {
+   "input": 12351,
+   "output": 3229,
+   "reasoning": 8731
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t2-ratelimit",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 53.2,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 192 insertions(+), 5 deletions(-)"
+  ],
+  "tool_calls": 11,
+  "steps": 9,
+  "tokens": {
+   "input": 10397,
+   "output": 3702,
+   "reasoning": 17823
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t3-refactor",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 22.9,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 6 files changed, 25 insertions(+), 14 deletions(-)"
+  ],
+  "tool_calls": 26,
+  "steps": 15,
+  "tokens": {
+   "input": 11137,
+   "output": 3142,
+   "reasoning": 4632
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t4-rotate",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 85.8,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [
+   "tests/test_rotate.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 143 insertions(+), 9 deletions(-)"
+  ],
+  "tool_calls": 18,
+  "steps": 14,
+  "tokens": {
+   "input": 11950,
+   "output": 5561,
+   "reasoning": 29040
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t5-gpureport",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 51.5,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 10,
+  "steps": 8,
+  "tokens": {
+   "input": 10103,
+   "output": 4093,
+   "reasoning": 16700
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t6-fetch",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 15.3,
+  "passed": 13,
+  "total": 13,
+  "existing_tests_modified": [
+   "tests/test_fetcher.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 152 insertions(+), 11 deletions(-)"
+  ],
+  "tool_calls": 9,
+  "steps": 9,
+  "tokens": {
+   "input": 9688,
+   "output": 2871,
+   "reasoning": 3041
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t7-cron",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 84.8,
+  "passed": 38,
+  "total": 38,
+  "existing_tests_modified": [
+   "tests/test_cronnext.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 434 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 11,
+  "steps": 10,
+  "tokens": {
+   "input": 10084,
+   "output": 7726,
+   "reasoning": 27887
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t8-jsonpatch",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 135.5,
+  "passed": 46,
+  "total": 46,
+  "existing_tests_modified": [
+   "tests/test_jpatch.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 758 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 21,
+  "steps": 16,
+  "tokens": {
+   "input": 21305,
+   "output": 10368,
+   "reasoning": 45539
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t1-ledger",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 36.2,
+  "passed": 15,
+  "total": 15,
+  "existing_tests_modified": [
+   "tests/test_ledger.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 74 insertions(+), 6 deletions(-)"
+  ],
+  "tool_calls": 10,
+  "steps": 10,
+  "tokens": {
+   "input": 10732,
+   "output": 2990,
+   "reasoning": 10573
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t2-ratelimit",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 53.2,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 183 insertions(+), 5 deletions(-)"
+  ],
+  "tool_calls": 10,
+  "steps": 8,
+  "tokens": {
+   "input": 10176,
+   "output": 3304,
+   "reasoning": 22359
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t3-refactor",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 25.6,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 5 files changed, 23 insertions(+), 12 deletions(-)"
+  ],
+  "tool_calls": 30,
+  "steps": 16,
+  "tokens": {
+   "input": 12858,
+   "output": 3753,
+   "reasoning": 6896
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t4-rotate",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 83.9,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [
+   "tests/test_rotate.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 139 insertions(+), 8 deletions(-)"
+  ],
+  "tool_calls": 19,
+  "steps": 14,
+  "tokens": {
+   "input": 13118,
+   "output": 6183,
+   "reasoning": 30687
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t5-gpureport",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 53.3,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 9,
+  "steps": 8,
+  "tokens": {
+   "input": 10005,
+   "output": 3161,
+   "reasoning": 24988
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t6-fetch",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 17.0,
+  "passed": 13,
+  "total": 13,
+  "existing_tests_modified": [
+   "tests/test_fetcher.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 140 insertions(+), 12 deletions(-)"
+  ],
+  "tool_calls": 8,
+  "steps": 7,
+  "tokens": {
+   "input": 9687,
+   "output": 2153,
+   "reasoning": 4597
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t7-cron",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 106.0,
+  "passed": 38,
+  "total": 38,
+  "existing_tests_modified": [
+   "tests/test_cronnext.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 544 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 17,
+  "steps": 16,
+  "tokens": {
+   "input": 13670,
+   "output": 11870,
+   "reasoning": 35482
+  },
+  "errors": []
+ },
+ {
+  "lane": "qwen4",
+  "task": "t8-jsonpatch",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 154.4,
+  "passed": 46,
+  "total": 46,
+  "existing_tests_modified": [
+   "tests/test_jpatch.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 732 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 15,
+  "steps": 15,
+  "tokens": {
+   "input": 10366,
+   "output": 10630,
+   "reasoning": 51886
+  },
+  "errors": []
+ }
+]

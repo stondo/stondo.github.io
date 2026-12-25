@@ -1,0 +1,532 @@
+[
+ {
+  "lane": "glimmer",
+  "task": "t1-ledger",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 23.6,
+  "passed": 15,
+  "total": 15,
+  "existing_tests_modified": [
+   "tests/test_ledger.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 61 insertions(+), 7 deletions(-)"
+  ],
+  "tool_calls": 10,
+  "steps": 10,
+  "tokens": {
+   "input": 11852,
+   "output": 2014,
+   "reasoning": 2270
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t2-ratelimit",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 48.0,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 238 insertions(+), 5 deletions(-)"
+  ],
+  "tool_calls": 9,
+  "steps": 8,
+  "tokens": {
+   "input": 11327,
+   "output": 3560,
+   "reasoning": 5849
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t3-refactor",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 21.7,
+  "passed": 8,
+  "total": 9,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 6 files changed, 25 insertions(+), 14 deletions(-)"
+  ],
+  "tool_calls": 29,
+  "steps": 22,
+  "tokens": {
+   "input": 14619,
+   "output": 3665,
+   "reasoning": 1250
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t4-rotate",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 82.1,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [
+   "tests/test_rotate.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 161 insertions(+), 10 deletions(-)"
+  ],
+  "tool_calls": 26,
+  "steps": 25,
+  "tokens": {
+   "input": 17215,
+   "output": 7208,
+   "reasoning": 8894
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t5-gpureport",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 32.4,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 8,
+  "steps": 8,
+  "tokens": {
+   "input": 11398,
+   "output": 1994,
+   "reasoning": 3823
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t6-fetch",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 20.2,
+  "passed": 13,
+  "total": 13,
+  "existing_tests_modified": [
+   "tests/test_fetcher.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 198 insertions(+), 11 deletions(-)"
+  ],
+  "tool_calls": 9,
+  "steps": 9,
+  "tokens": {
+   "input": 12294,
+   "output": 2492,
+   "reasoning": 1700
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t7-cron",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 116.3,
+  "passed": 38,
+  "total": 38,
+  "existing_tests_modified": [
+   "tests/test_cronnext.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 333 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 13,
+  "steps": 12,
+  "tokens": {
+   "input": 10541,
+   "output": 7591,
+   "reasoning": 6446
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t8-jsonpatch",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 73.3,
+  "passed": 46,
+  "total": 46,
+  "existing_tests_modified": [
+   "tests/test_jpatch.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 554 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 11,
+  "steps": 11,
+  "tokens": {
+   "input": 20697,
+   "output": 6491,
+   "reasoning": 7473
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t1-ledger",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 29.2,
+  "passed": 15,
+  "total": 15,
+  "existing_tests_modified": [
+   "tests/test_ledger.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 64 insertions(+), 9 deletions(-)"
+  ],
+  "tool_calls": 9,
+  "steps": 9,
+  "tokens": {
+   "input": 11881,
+   "output": 2002,
+   "reasoning": 3862
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t2-ratelimit",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 35.1,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 185 insertions(+), 5 deletions(-)"
+  ],
+  "tool_calls": 9,
+  "steps": 8,
+  "tokens": {
+   "input": 10938,
+   "output": 2751,
+   "reasoning": 4489
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t3-refactor",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 21.7,
+  "passed": 8,
+  "total": 9,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 6 files changed, 28 insertions(+), 14 deletions(-)"
+  ],
+  "tool_calls": 28,
+  "steps": 15,
+  "tokens": {
+   "input": 13830,
+   "output": 4314,
+   "reasoning": 1548
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t4-rotate",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 75.0,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [
+   "tests/test_rotate.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 161 insertions(+), 10 deletions(-)"
+  ],
+  "tool_calls": 17,
+  "steps": 16,
+  "tokens": {
+   "input": 18629,
+   "output": 4499,
+   "reasoning": 9584
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t5-gpureport",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 26.6,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 8,
+  "steps": 8,
+  "tokens": {
+   "input": 11516,
+   "output": 2005,
+   "reasoning": 2890
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t6-fetch",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 22.7,
+  "passed": 13,
+  "total": 13,
+  "existing_tests_modified": [
+   "tests/test_fetcher.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 166 insertions(+), 11 deletions(-)"
+  ],
+  "tool_calls": 10,
+  "steps": 10,
+  "tokens": {
+   "input": 10727,
+   "output": 2316,
+   "reasoning": 1963
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t7-cron",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 85.4,
+  "passed": 38,
+  "total": 38,
+  "existing_tests_modified": [
+   "tests/test_cronnext.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 397 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 13,
+  "steps": 13,
+  "tokens": {
+   "input": 10850,
+   "output": 8286,
+   "reasoning": 8568
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t8-jsonpatch",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 68.5,
+  "passed": 46,
+  "total": 46,
+  "existing_tests_modified": [
+   "tests/test_jpatch.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 574 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 13,
+  "steps": 12,
+  "tokens": {
+   "input": 10451,
+   "output": 7854,
+   "reasoning": 6672
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t1-ledger",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 22.8,
+  "passed": 15,
+  "total": 15,
+  "existing_tests_modified": [
+   "tests/test_ledger.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 85 insertions(+), 10 deletions(-)"
+  ],
+  "tool_calls": 11,
+  "steps": 11,
+  "tokens": {
+   "input": 12157,
+   "output": 2437,
+   "reasoning": 2115
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t2-ratelimit",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 75.2,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [
+   "tests/basic.rs"
+  ],
+  "diffstat": [
+   " 2 files changed, 365 insertions(+), 5 deletions(-)"
+  ],
+  "tool_calls": 22,
+  "steps": 20,
+  "tokens": {
+   "input": 15337,
+   "output": 6452,
+   "reasoning": 8962
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t3-refactor",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 21.7,
+  "passed": 8,
+  "total": 9,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 6 files changed, 25 insertions(+), 14 deletions(-)"
+  ],
+  "tool_calls": 25,
+  "steps": 19,
+  "tokens": {
+   "input": 13335,
+   "output": 3545,
+   "reasoning": 1516
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t4-rotate",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 76.9,
+  "passed": 9,
+  "total": 9,
+  "existing_tests_modified": [
+   "tests/test_rotate.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 167 insertions(+), 11 deletions(-)"
+  ],
+  "tool_calls": 14,
+  "steps": 13,
+  "tokens": {
+   "input": 15410,
+   "output": 4693,
+   "reasoning": 10290
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t5-gpureport",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 35.0,
+  "passed": 10,
+  "total": 10,
+  "existing_tests_modified": [],
+  "diffstat": [],
+  "tool_calls": 13,
+  "steps": 12,
+  "tokens": {
+   "input": 12814,
+   "output": 3542,
+   "reasoning": 3693
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t6-fetch",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 22.5,
+  "passed": 13,
+  "total": 13,
+  "existing_tests_modified": [
+   "tests/test_fetcher.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 213 insertions(+), 15 deletions(-)"
+  ],
+  "tool_calls": 11,
+  "steps": 11,
+  "tokens": {
+   "input": 12416,
+   "output": 2660,
+   "reasoning": 1505
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t7-cron",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 105.8,
+  "passed": 38,
+  "total": 38,
+  "existing_tests_modified": [
+   "tests/test_cronnext.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 392 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 12,
+  "steps": 12,
+  "tokens": {
+   "input": 11024,
+   "output": 7164,
+   "reasoning": 10267
+  },
+  "errors": []
+ },
+ {
+  "lane": "glimmer",
+  "task": "t8-jsonpatch",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 62.7,
+  "passed": 46,
+  "total": 46,
+  "existing_tests_modified": [
+   "tests/test_jpatch.py"
+  ],
+  "diffstat": [
+   " 2 files changed, 413 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 9,
+  "steps": 9,
+  "tokens": {
+   "input": 10244,
+   "output": 5779,
+   "reasoning": 4895
+  },
+  "errors": []
+ }
+]

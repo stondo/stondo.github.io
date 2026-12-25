@@ -1,0 +1,1310 @@
+[
+{
+"example": 1,
+"section": "Tabs",
+"markdown": "\tfoo\tbaz\t\tbim\n",
+"html": "<pre><code>foo\tbaz\t\tbim\n</code></pre>\n"
+},
+{
+"example": 4,
+"section": "Tabs",
+"markdown": "  - foo\n\n\tbar\n",
+"html": "<ul>\n<li>\n<p>foo</p>\n<p>bar</p>\n</li>\n</ul>\n"
+},
+{
+"example": 7,
+"section": "Tabs",
+"markdown": "-\t\tfoo\n",
+"html": "<ul>\n<li>\n<pre><code>  foo\n</code></pre>\n</li>\n</ul>\n"
+},
+{
+"example": 10,
+"section": "Tabs",
+"markdown": "#\tFoo\n",
+"html": "<h1>Foo</h1>\n"
+},
+{
+"example": 13,
+"section": "Backslash escapes",
+"markdown": "\\\t\\A\\a\\ \\3\\φ\\«\n",
+"html": "<p>\\\t\\A\\a\\ \\3\\φ\\«</p>\n"
+},
+{
+"example": 16,
+"section": "Backslash escapes",
+"markdown": "foo\\\nbar\n",
+"html": "<p>foo<br />\nbar</p>\n"
+},
+{
+"example": 19,
+"section": "Backslash escapes",
+"markdown": "~~~\n\\[\\]\n~~~\n",
+"html": "<pre><code>\\[\\]\n</code></pre>\n"
+},
+{
+"example": 22,
+"section": "Backslash escapes",
+"markdown": "[foo](/bar\\* \"ti\\*tle\")\n",
+"html": "<p><a href=\"/bar*\" title=\"ti*tle\">foo</a></p>\n"
+},
+{
+"example": 25,
+"section": "Entity and numeric character references",
+"markdown": "&nbsp; &amp; &copy; &AElig; &Dcaron;\n&frac34; &HilbertSpace; &DifferentialD;\n&ClockwiseContourIntegral; &ngE;\n",
+"html": "<p>  &amp; © Æ Ď\n¾ ℋ ⅆ\n∲ ≧̸</p>\n"
+},
+{
+"example": 28,
+"section": "Entity and numeric character references",
+"markdown": "&nbsp &x; &#; &#x;\n&#87654321;\n&#abcdef0;\n&ThisIsNotDefined; &hi?;\n",
+"html": "<p>&amp;nbsp &amp;x; &amp;#; &amp;#x;\n&amp;#87654321;\n&amp;#abcdef0;\n&amp;ThisIsNotDefined; &amp;hi?;</p>\n"
+},
+{
+"example": 31,
+"section": "Entity and numeric character references",
+"markdown": "<a href=\"&ouml;&ouml;.html\">\n",
+"html": "<a href=\"&ouml;&ouml;.html\">\n"
+},
+{
+"example": 34,
+"section": "Entity and numeric character references",
+"markdown": "``` f&ouml;&ouml;\nfoo\n```\n",
+"html": "<pre><code class=\"language-föö\">foo\n</code></pre>\n"
+},
+{
+"example": 37,
+"section": "Entity and numeric character references",
+"markdown": "&#42;foo&#42;\n*foo*\n",
+"html": "<p>*foo*\n<em>foo</em></p>\n"
+},
+{
+"example": 40,
+"section": "Entity and numeric character references",
+"markdown": "&#9;foo\n",
+"html": "<p>\tfoo</p>\n"
+},
+{
+"example": 43,
+"section": "Thematic breaks",
+"markdown": "***\n---\n___\n",
+"html": "<hr />\n<hr />\n<hr />\n"
+},
+{
+"example": 46,
+"section": "Thematic breaks",
+"markdown": "--\n**\n__\n",
+"html": "<p>--\n**\n__</p>\n"
+},
+{
+"example": 49,
+"section": "Thematic breaks",
+"markdown": "Foo\n    ***\n",
+"html": "<p>Foo\n***</p>\n"
+},
+{
+"example": 52,
+"section": "Thematic breaks",
+"markdown": " **  * ** * ** * **\n",
+"html": "<hr />\n"
+},
+{
+"example": 55,
+"section": "Thematic breaks",
+"markdown": "_ _ _ _ a\n\na------\n\n---a---\n",
+"html": "<p>_ _ _ _ a</p>\n<p>a------</p>\n<p>---a---</p>\n"
+},
+{
+"example": 58,
+"section": "Thematic breaks",
+"markdown": "Foo\n***\nbar\n",
+"html": "<p>Foo</p>\n<hr />\n<p>bar</p>\n"
+},
+{
+"example": 61,
+"section": "Thematic breaks",
+"markdown": "- Foo\n- * * *\n",
+"html": "<ul>\n<li>Foo</li>\n<li>\n<hr />\n</li>\n</ul>\n"
+},
+{
+"example": 64,
+"section": "ATX headings",
+"markdown": "#5 bolt\n\n#hashtag\n",
+"html": "<p>#5 bolt</p>\n<p>#hashtag</p>\n"
+},
+{
+"example": 67,
+"section": "ATX headings",
+"markdown": "#                  foo                     \n",
+"html": "<h1>foo</h1>\n"
+},
+{
+"example": 70,
+"section": "ATX headings",
+"markdown": "foo\n    # bar\n",
+"html": "<p>foo\n# bar</p>\n"
+},
+{
+"example": 73,
+"section": "ATX headings",
+"markdown": "### foo ###     \n",
+"html": "<h3>foo</h3>\n"
+},
+{
+"example": 76,
+"section": "ATX headings",
+"markdown": "### foo \\###\n## foo #\\##\n# foo \\#\n",
+"html": "<h3>foo ###</h3>\n<h2>foo ###</h2>\n<h1>foo #</h1>\n"
+},
+{
+"example": 79,
+"section": "ATX headings",
+"markdown": "## \n#\n### ###\n",
+"html": "<h2></h2>\n<h1></h1>\n<h3></h3>\n"
+},
+{
+"example": 82,
+"section": "Setext headings",
+"markdown": "  Foo *bar\nbaz*\t\n====\n",
+"html": "<h1>Foo <em>bar\nbaz</em></h1>\n"
+},
+{
+"example": 85,
+"section": "Setext headings",
+"markdown": "    Foo\n    ---\n\n    Foo\n---\n",
+"html": "<pre><code>Foo\n---\n\nFoo\n</code></pre>\n<hr />\n"
+},
+{
+"example": 88,
+"section": "Setext headings",
+"markdown": "Foo\n= =\n\nFoo\n--- -\n",
+"html": "<p>Foo\n= =</p>\n<p>Foo</p>\n<hr />\n"
+},
+{
+"example": 91,
+"section": "Setext headings",
+"markdown": "`Foo\n----\n`\n\n<a title=\"a lot\n---\nof dashes\"/>\n",
+"html": "<h2>`Foo</h2>\n<p>`</p>\n<h2>&lt;a title=&quot;a lot</h2>\n<p>of dashes&quot;/&gt;</p>\n"
+},
+{
+"example": 94,
+"section": "Setext headings",
+"markdown": "- Foo\n---\n",
+"html": "<ul>\n<li>Foo</li>\n</ul>\n<hr />\n"
+},
+{
+"example": 97,
+"section": "Setext headings",
+"markdown": "\n====\n",
+"html": "<p>====</p>\n"
+},
+{
+"example": 100,
+"section": "Setext headings",
+"markdown": "    foo\n---\n",
+"html": "<pre><code>foo\n</code></pre>\n<hr />\n"
+},
+{
+"example": 103,
+"section": "Setext headings",
+"markdown": "Foo\n\nbar\n---\nbaz\n",
+"html": "<p>Foo</p>\n<h2>bar</h2>\n<p>baz</p>\n"
+},
+{
+"example": 106,
+"section": "Setext headings",
+"markdown": "Foo\nbar\n\\---\nbaz\n",
+"html": "<p>Foo\nbar\n---\nbaz</p>\n"
+},
+{
+"example": 109,
+"section": "Indented code blocks",
+"markdown": "1.  foo\n\n    - bar\n",
+"html": "<ol>\n<li>\n<p>foo</p>\n<ul>\n<li>bar</li>\n</ul>\n</li>\n</ol>\n"
+},
+{
+"example": 112,
+"section": "Indented code blocks",
+"markdown": "    chunk1\n      \n      chunk2\n",
+"html": "<pre><code>chunk1\n  \n  chunk2\n</code></pre>\n"
+},
+{
+"example": 115,
+"section": "Indented code blocks",
+"markdown": "# Heading\n    foo\nHeading\n------\n    foo\n----\n",
+"html": "<h1>Heading</h1>\n<pre><code>foo\n</code></pre>\n<h2>Heading</h2>\n<pre><code>foo\n</code></pre>\n<hr />\n"
+},
+{
+"example": 118,
+"section": "Indented code blocks",
+"markdown": "    foo  \n",
+"html": "<pre><code>foo  \n</code></pre>\n"
+},
+{
+"example": 121,
+"section": "Fenced code blocks",
+"markdown": "``\nfoo\n``\n",
+"html": "<p><code>foo</code></p>\n"
+},
+{
+"example": 124,
+"section": "Fenced code blocks",
+"markdown": "````\naaa\n```\n``````\n",
+"html": "<pre><code>aaa\n```\n</code></pre>\n"
+},
+{
+"example": 127,
+"section": "Fenced code blocks",
+"markdown": "`````\n\n```\naaa\n",
+"html": "<pre><code>\n```\naaa\n</code></pre>\n"
+},
+{
+"example": 130,
+"section": "Fenced code blocks",
+"markdown": "```\n```\n",
+"html": "<pre><code></code></pre>\n"
+},
+{
+"example": 133,
+"section": "Fenced code blocks",
+"markdown": "   ```\n   aaa\n    aaa\n  aaa\n   ```\n",
+"html": "<pre><code>aaa\n aaa\naaa\n</code></pre>\n"
+},
+{
+"example": 136,
+"section": "Fenced code blocks",
+"markdown": "   ```\naaa\n  ```\n",
+"html": "<pre><code>aaa\n</code></pre>\n"
+},
+{
+"example": 139,
+"section": "Fenced code blocks",
+"markdown": "~~~~~~\naaa\n~~~ ~~\n",
+"html": "<pre><code>aaa\n~~~ ~~\n</code></pre>\n"
+},
+{
+"example": 142,
+"section": "Fenced code blocks",
+"markdown": "```ruby\ndef foo(x)\n  return 3\nend\n```\n",
+"html": "<pre><code class=\"language-ruby\">def foo(x)\n  return 3\nend\n</code></pre>\n"
+},
+{
+"example": 145,
+"section": "Fenced code blocks",
+"markdown": "``` aa ```\nfoo\n",
+"html": "<p><code>aa</code>\nfoo</p>\n"
+},
+{
+"example": 148,
+"section": "HTML blocks",
+"markdown": "<table><tr><td>\n<pre>\n**Hello**,\n\n_world_.\n</pre>\n</td></tr></table>\n",
+"html": "<table><tr><td>\n<pre>\n**Hello**,\n<p><em>world</em>.\n</pre></p>\n</td></tr></table>\n"
+},
+{
+"example": 151,
+"section": "HTML blocks",
+"markdown": "</div>\n*foo*\n",
+"html": "</div>\n*foo*\n"
+},
+{
+"example": 154,
+"section": "HTML blocks",
+"markdown": "<div id=\"foo\" class=\"bar\n  baz\">\n</div>\n",
+"html": "<div id=\"foo\" class=\"bar\n  baz\">\n</div>\n"
+},
+{
+"example": 157,
+"section": "HTML blocks",
+"markdown": "<div class\nfoo\n",
+"html": "<div class\nfoo\n"
+},
+{
+"example": 160,
+"section": "HTML blocks",
+"markdown": "<table><tr><td>\nfoo\n</td></tr></table>\n",
+"html": "<table><tr><td>\nfoo\n</td></tr></table>\n"
+},
+{
+"example": 163,
+"section": "HTML blocks",
+"markdown": "<Warning>\n*bar*\n</Warning>\n",
+"html": "<Warning>\n*bar*\n</Warning>\n"
+},
+{
+"example": 166,
+"section": "HTML blocks",
+"markdown": "<del>\n*foo*\n</del>\n",
+"html": "<del>\n*foo*\n</del>\n"
+},
+{
+"example": 169,
+"section": "HTML blocks",
+"markdown": "<pre language=\"haskell\"><code>\nimport Text.HTML.TagSoup\n\nmain :: IO ()\nmain = print $ parseTags tags\n</code></pre>\nokay\n",
+"html": "<pre language=\"haskell\"><code>\nimport Text.HTML.TagSoup\n\nmain :: IO ()\nmain = print $ parseTags tags\n</code></pre>\n<p>okay</p>\n"
+},
+{
+"example": 172,
+"section": "HTML blocks",
+"markdown": "<style\n  type=\"text/css\">\nh1 {color:red;}\n\np {color:blue;}\n</style>\nokay\n",
+"html": "<style\n  type=\"text/css\">\nh1 {color:red;}\n\np {color:blue;}\n</style>\n<p>okay</p>\n"
+},
+{
+"example": 175,
+"section": "HTML blocks",
+"markdown": "- <div>\n- foo\n",
+"html": "<ul>\n<li>\n<div>\n</li>\n<li>foo</li>\n</ul>\n"
+},
+{
+"example": 178,
+"section": "HTML blocks",
+"markdown": "<script>\nfoo\n</script>1. *bar*\n",
+"html": "<script>\nfoo\n</script>1. *bar*\n"
+},
+{
+"example": 181,
+"section": "HTML blocks",
+"markdown": "<!DOCTYPE html>\n",
+"html": "<!DOCTYPE html>\n"
+},
+{
+"example": 184,
+"section": "HTML blocks",
+"markdown": "  <div>\n\n    <div>\n",
+"html": "  <div>\n<pre><code>&lt;div&gt;\n</code></pre>\n"
+},
+{
+"example": 187,
+"section": "HTML blocks",
+"markdown": "Foo\n<a href=\"bar\">\nbaz\n",
+"html": "<p>Foo\n<a href=\"bar\">\nbaz</p>\n"
+},
+{
+"example": 190,
+"section": "HTML blocks",
+"markdown": "<table>\n\n<tr>\n\n<td>\nHi\n</td>\n\n</tr>\n\n</table>\n",
+"html": "<table>\n<tr>\n<td>\nHi\n</td>\n</tr>\n</table>\n"
+},
+{
+"example": 193,
+"section": "Link reference definitions",
+"markdown": "   [foo]: \n      /url  \n           'the title'  \n\n[foo]\n",
+"html": "<p><a href=\"/url\" title=\"the title\">foo</a></p>\n"
+},
+{
+"example": 196,
+"section": "Link reference definitions",
+"markdown": "[foo]: /url '\ntitle\nline1\nline2\n'\n\n[foo]\n",
+"html": "<p><a href=\"/url\" title=\"\ntitle\nline1\nline2\n\">foo</a></p>\n"
+},
+{
+"example": 199,
+"section": "Link reference definitions",
+"markdown": "[foo]:\n\n[foo]\n",
+"html": "<p>[foo]:</p>\n<p>[foo]</p>\n"
+},
+{
+"example": 202,
+"section": "Link reference definitions",
+"markdown": "[foo]: /url\\bar\\*baz \"foo\\\"bar\\baz\"\n\n[foo]\n",
+"html": "<p><a href=\"/url%5Cbar*baz\" title=\"foo&quot;bar\\baz\">foo</a></p>\n"
+},
+{
+"example": 205,
+"section": "Link reference definitions",
+"markdown": "[FOO]: /url\n\n[Foo]\n",
+"html": "<p><a href=\"/url\">Foo</a></p>\n"
+},
+{
+"example": 208,
+"section": "Link reference definitions",
+"markdown": "[\nfoo\n]: /url\nbar\n",
+"html": "<p>bar</p>\n"
+},
+{
+"example": 211,
+"section": "Link reference definitions",
+"markdown": "    [foo]: /url \"title\"\n\n[foo]\n",
+"html": "<pre><code>[foo]: /url &quot;title&quot;\n</code></pre>\n<p>[foo]</p>\n"
+},
+{
+"example": 214,
+"section": "Link reference definitions",
+"markdown": "# [Foo]\n[foo]: /url\n> bar\n",
+"html": "<h1><a href=\"/url\">Foo</a></h1>\n<blockquote>\n<p>bar</p>\n</blockquote>\n"
+},
+{
+"example": 217,
+"section": "Link reference definitions",
+"markdown": "[foo]: /foo-url \"foo\"\n[bar]: /bar-url\n  \"bar\"\n[baz]: /baz-url\n\n[foo],\n[bar],\n[baz]\n",
+"html": "<p><a href=\"/foo-url\" title=\"foo\">foo</a>,\n<a href=\"/bar-url\" title=\"bar\">bar</a>,\n<a href=\"/baz-url\">baz</a></p>\n"
+},
+{
+"example": 220,
+"section": "Paragraphs",
+"markdown": "aaa\nbbb\n\nccc\nddd\n",
+"html": "<p>aaa\nbbb</p>\n<p>ccc\nddd</p>\n"
+},
+{
+"example": 223,
+"section": "Paragraphs",
+"markdown": "aaa\n             bbb\n                                       ccc\n",
+"html": "<p>aaa\nbbb\nccc</p>\n"
+},
+{
+"example": 226,
+"section": "Paragraphs",
+"markdown": "aaa     \nbbb     \n",
+"html": "<p>aaa<br />\nbbb</p>\n"
+},
+{
+"example": 229,
+"section": "Block quotes",
+"markdown": "># Foo\n>bar\n> baz\n",
+"html": "<blockquote>\n<h1>Foo</h1>\n<p>bar\nbaz</p>\n</blockquote>\n"
+},
+{
+"example": 232,
+"section": "Block quotes",
+"markdown": "> # Foo\n> bar\nbaz\n",
+"html": "<blockquote>\n<h1>Foo</h1>\n<p>bar\nbaz</p>\n</blockquote>\n"
+},
+{
+"example": 235,
+"section": "Block quotes",
+"markdown": "> - foo\n- bar\n",
+"html": "<blockquote>\n<ul>\n<li>foo</li>\n</ul>\n</blockquote>\n<ul>\n<li>bar</li>\n</ul>\n"
+},
+{
+"example": 238,
+"section": "Block quotes",
+"markdown": "> foo\n    - bar\n",
+"html": "<blockquote>\n<p>foo\n- bar</p>\n</blockquote>\n"
+},
+{
+"example": 241,
+"section": "Block quotes",
+"markdown": ">\n> foo\n>  \n",
+"html": "<blockquote>\n<p>foo</p>\n</blockquote>\n"
+},
+{
+"example": 244,
+"section": "Block quotes",
+"markdown": "> foo\n>\n> bar\n",
+"html": "<blockquote>\n<p>foo</p>\n<p>bar</p>\n</blockquote>\n"
+},
+{
+"example": 247,
+"section": "Block quotes",
+"markdown": "> bar\nbaz\n",
+"html": "<blockquote>\n<p>bar\nbaz</p>\n</blockquote>\n"
+},
+{
+"example": 250,
+"section": "Block quotes",
+"markdown": "> > > foo\nbar\n",
+"html": "<blockquote>\n<blockquote>\n<blockquote>\n<p>foo\nbar</p>\n</blockquote>\n</blockquote>\n</blockquote>\n"
+},
+{
+"example": 253,
+"section": "List items",
+"markdown": "A paragraph\nwith two lines.\n\n    indented code\n\n> A block quote.\n",
+"html": "<p>A paragraph\nwith two lines.</p>\n<pre><code>indented code\n</code></pre>\n<blockquote>\n<p>A block quote.</p>\n</blockquote>\n"
+},
+{
+"example": 256,
+"section": "List items",
+"markdown": "- one\n\n  two\n",
+"html": "<ul>\n<li>\n<p>one</p>\n<p>two</p>\n</li>\n</ul>\n"
+},
+{
+"example": 259,
+"section": "List items",
+"markdown": "   > > 1.  one\n>>\n>>     two\n",
+"html": "<blockquote>\n<blockquote>\n<ol>\n<li>\n<p>one</p>\n<p>two</p>\n</li>\n</ol>\n</blockquote>\n</blockquote>\n"
+},
+{
+"example": 262,
+"section": "List items",
+"markdown": "- foo\n\n\n  bar\n",
+"html": "<ul>\n<li>\n<p>foo</p>\n<p>bar</p>\n</li>\n</ul>\n"
+},
+{
+"example": 265,
+"section": "List items",
+"markdown": "123456789. ok\n",
+"html": "<ol start=\"123456789\">\n<li>ok</li>\n</ol>\n"
+},
+{
+"example": 268,
+"section": "List items",
+"markdown": "003. ok\n",
+"html": "<ol start=\"3\">\n<li>ok</li>\n</ol>\n"
+},
+{
+"example": 271,
+"section": "List items",
+"markdown": "  10.  foo\n\n           bar\n",
+"html": "<ol start=\"10\">\n<li>\n<p>foo</p>\n<pre><code>bar\n</code></pre>\n</li>\n</ol>\n"
+},
+{
+"example": 274,
+"section": "List items",
+"markdown": "1.      indented code\n\n   paragraph\n\n       more code\n",
+"html": "<ol>\n<li>\n<pre><code> indented code\n</code></pre>\n<p>paragraph</p>\n<pre><code>more code\n</code></pre>\n</li>\n</ol>\n"
+},
+{
+"example": 277,
+"section": "List items",
+"markdown": "-  foo\n\n   bar\n",
+"html": "<ul>\n<li>\n<p>foo</p>\n<p>bar</p>\n</li>\n</ul>\n"
+},
+{
+"example": 280,
+"section": "List items",
+"markdown": "-\n\n  foo\n",
+"html": "<ul>\n<li></li>\n</ul>\n<p>foo</p>\n"
+},
+{
+"example": 283,
+"section": "List items",
+"markdown": "1. foo\n2.\n3. bar\n",
+"html": "<ol>\n<li>foo</li>\n<li></li>\n<li>bar</li>\n</ol>\n"
+},
+{
+"example": 286,
+"section": "List items",
+"markdown": " 1.  A paragraph\n     with two lines.\n\n         indented code\n\n     > A block quote.\n",
+"html": "<ol>\n<li>\n<p>A paragraph\nwith two lines.</p>\n<pre><code>indented code\n</code></pre>\n<blockquote>\n<p>A block quote.</p>\n</blockquote>\n</li>\n</ol>\n"
+},
+{
+"example": 289,
+"section": "List items",
+"markdown": "    1.  A paragraph\n        with two lines.\n\n            indented code\n\n        > A block quote.\n",
+"html": "<pre><code>1.  A paragraph\n    with two lines.\n\n        indented code\n\n    &gt; A block quote.\n</code></pre>\n"
+},
+{
+"example": 292,
+"section": "List items",
+"markdown": "> 1. > Blockquote\ncontinued here.\n",
+"html": "<blockquote>\n<ol>\n<li>\n<blockquote>\n<p>Blockquote\ncontinued here.</p>\n</blockquote>\n</li>\n</ol>\n</blockquote>\n"
+},
+{
+"example": 295,
+"section": "List items",
+"markdown": "- foo\n - bar\n  - baz\n   - boo\n",
+"html": "<ul>\n<li>foo</li>\n<li>bar</li>\n<li>baz</li>\n<li>boo</li>\n</ul>\n"
+},
+{
+"example": 298,
+"section": "List items",
+"markdown": "- - foo\n",
+"html": "<ul>\n<li>\n<ul>\n<li>foo</li>\n</ul>\n</li>\n</ul>\n"
+},
+{
+"example": 301,
+"section": "Lists",
+"markdown": "- foo\n- bar\n+ baz\n",
+"html": "<ul>\n<li>foo</li>\n<li>bar</li>\n</ul>\n<ul>\n<li>baz</li>\n</ul>\n"
+},
+{
+"example": 304,
+"section": "Lists",
+"markdown": "The number of windows in my house is\n14.  The number of doors is 6.\n",
+"html": "<p>The number of windows in my house is\n14.  The number of doors is 6.</p>\n"
+},
+{
+"example": 307,
+"section": "Lists",
+"markdown": "- foo\n  - bar\n    - baz\n\n\n      bim\n",
+"html": "<ul>\n<li>foo\n<ul>\n<li>bar\n<ul>\n<li>\n<p>baz</p>\n<p>bim</p>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n"
+},
+{
+"example": 310,
+"section": "Lists",
+"markdown": "- a\n - b\n  - c\n   - d\n  - e\n - f\n- g\n",
+"html": "<ul>\n<li>a</li>\n<li>b</li>\n<li>c</li>\n<li>d</li>\n<li>e</li>\n<li>f</li>\n<li>g</li>\n</ul>\n"
+},
+{
+"example": 313,
+"section": "Lists",
+"markdown": "1. a\n\n  2. b\n\n    3. c\n",
+"html": "<ol>\n<li>\n<p>a</p>\n</li>\n<li>\n<p>b</p>\n</li>\n</ol>\n<pre><code>3. c\n</code></pre>\n"
+},
+{
+"example": 316,
+"section": "Lists",
+"markdown": "- a\n- b\n\n  c\n- d\n",
+"html": "<ul>\n<li>\n<p>a</p>\n</li>\n<li>\n<p>b</p>\n<p>c</p>\n</li>\n<li>\n<p>d</p>\n</li>\n</ul>\n"
+},
+{
+"example": 319,
+"section": "Lists",
+"markdown": "- a\n  - b\n\n    c\n- d\n",
+"html": "<ul>\n<li>a\n<ul>\n<li>\n<p>b</p>\n<p>c</p>\n</li>\n</ul>\n</li>\n<li>d</li>\n</ul>\n"
+},
+{
+"example": 322,
+"section": "Lists",
+"markdown": "- a\n",
+"html": "<ul>\n<li>a</li>\n</ul>\n"
+},
+{
+"example": 325,
+"section": "Lists",
+"markdown": "* foo\n  * bar\n\n  baz\n",
+"html": "<ul>\n<li>\n<p>foo</p>\n<ul>\n<li>bar</li>\n</ul>\n<p>baz</p>\n</li>\n</ul>\n"
+},
+{
+"example": 328,
+"section": "Code spans",
+"markdown": "`foo`\n",
+"html": "<p><code>foo</code></p>\n"
+},
+{
+"example": 331,
+"section": "Code spans",
+"markdown": "`  ``  `\n",
+"html": "<p><code> `` </code></p>\n"
+},
+{
+"example": 334,
+"section": "Code spans",
+"markdown": "` `\n`  `\n",
+"html": "<p><code> </code>\n<code>  </code></p>\n"
+},
+{
+"example": 337,
+"section": "Code spans",
+"markdown": "`foo   bar \nbaz`\n",
+"html": "<p><code>foo   bar  baz</code></p>\n"
+},
+{
+"example": 340,
+"section": "Code spans",
+"markdown": "` foo `` bar `\n",
+"html": "<p><code>foo `` bar</code></p>\n"
+},
+{
+"example": 343,
+"section": "Code spans",
+"markdown": "`<a href=\"`\">`\n",
+"html": "<p><code>&lt;a href=&quot;</code>&quot;&gt;`</p>\n"
+},
+{
+"example": 346,
+"section": "Code spans",
+"markdown": "<https://foo.bar.`baz>`\n",
+"html": "<p><a href=\"https://foo.bar.%60baz\">https://foo.bar.`baz</a>`</p>\n"
+},
+{
+"example": 349,
+"section": "Code spans",
+"markdown": "`foo``bar``\n",
+"html": "<p>`foo<code>bar</code></p>\n"
+},
+{
+"example": 352,
+"section": "Emphasis and strong emphasis",
+"markdown": "a*\"foo\"*\n",
+"html": "<p>a*&quot;foo&quot;*</p>\n"
+},
+{
+"example": 355,
+"section": "Emphasis and strong emphasis",
+"markdown": "foo*bar*\n",
+"html": "<p>foo<em>bar</em></p>\n"
+},
+{
+"example": 358,
+"section": "Emphasis and strong emphasis",
+"markdown": "_ foo bar_\n",
+"html": "<p>_ foo bar_</p>\n"
+},
+{
+"example": 361,
+"section": "Emphasis and strong emphasis",
+"markdown": "5_6_78\n",
+"html": "<p>5_6_78</p>\n"
+},
+{
+"example": 364,
+"section": "Emphasis and strong emphasis",
+"markdown": "foo-_(bar)_\n",
+"html": "<p>foo-<em>(bar)</em></p>\n"
+},
+{
+"example": 367,
+"section": "Emphasis and strong emphasis",
+"markdown": "*foo bar\n*\n",
+"html": "<p>*foo bar\n*</p>\n"
+},
+{
+"example": 370,
+"section": "Emphasis and strong emphasis",
+"markdown": "*foo*bar\n",
+"html": "<p><em>foo</em>bar</p>\n"
+},
+{
+"example": 373,
+"section": "Emphasis and strong emphasis",
+"markdown": "_(_foo_)_\n",
+"html": "<p><em>(<em>foo</em>)</em></p>\n"
+},
+{
+"example": 376,
+"section": "Emphasis and strong emphasis",
+"markdown": "_foo_bar_baz_\n",
+"html": "<p><em>foo_bar_baz</em></p>\n"
+},
+{
+"example": 379,
+"section": "Emphasis and strong emphasis",
+"markdown": "** foo bar**\n",
+"html": "<p>** foo bar**</p>\n"
+},
+{
+"example": 382,
+"section": "Emphasis and strong emphasis",
+"markdown": "__foo bar__\n",
+"html": "<p><strong>foo bar</strong></p>\n"
+},
+{
+"example": 385,
+"section": "Emphasis and strong emphasis",
+"markdown": "a__\"foo\"__\n",
+"html": "<p>a__&quot;foo&quot;__</p>\n"
+},
+{
+"example": 388,
+"section": "Emphasis and strong emphasis",
+"markdown": "пристаням__стремятся__\n",
+"html": "<p>пристаням__стремятся__</p>\n"
+},
+{
+"example": 391,
+"section": "Emphasis and strong emphasis",
+"markdown": "**foo bar **\n",
+"html": "<p>**foo bar **</p>\n"
+},
+{
+"example": 394,
+"section": "Emphasis and strong emphasis",
+"markdown": "**Gomphocarpus (*Gomphocarpus physocarpus*, syn.\n*Asclepias physocarpa*)**\n",
+"html": "<p><strong>Gomphocarpus (<em>Gomphocarpus physocarpus</em>, syn.\n<em>Asclepias physocarpa</em>)</strong></p>\n"
+},
+{
+"example": 397,
+"section": "Emphasis and strong emphasis",
+"markdown": "__foo bar __\n",
+"html": "<p>__foo bar __</p>\n"
+},
+{
+"example": 400,
+"section": "Emphasis and strong emphasis",
+"markdown": "__foo__bar\n",
+"html": "<p>__foo__bar</p>\n"
+},
+{
+"example": 403,
+"section": "Emphasis and strong emphasis",
+"markdown": "__(bar)__.\n",
+"html": "<p><strong>(bar)</strong>.</p>\n"
+},
+{
+"example": 406,
+"section": "Emphasis and strong emphasis",
+"markdown": "_foo __bar__ baz_\n",
+"html": "<p><em>foo <strong>bar</strong> baz</em></p>\n"
+},
+{
+"example": 409,
+"section": "Emphasis and strong emphasis",
+"markdown": "*foo *bar**\n",
+"html": "<p><em>foo <em>bar</em></em></p>\n"
+},
+{
+"example": 412,
+"section": "Emphasis and strong emphasis",
+"markdown": "*foo**bar*\n",
+"html": "<p><em>foo**bar</em></p>\n"
+},
+{
+"example": 415,
+"section": "Emphasis and strong emphasis",
+"markdown": "*foo**bar***\n",
+"html": "<p><em>foo<strong>bar</strong></em></p>\n"
+},
+{
+"example": 418,
+"section": "Emphasis and strong emphasis",
+"markdown": "*foo **bar *baz* bim** bop*\n",
+"html": "<p><em>foo <strong>bar <em>baz</em> bim</strong> bop</em></p>\n"
+},
+{
+"example": 421,
+"section": "Emphasis and strong emphasis",
+"markdown": "**** is not an empty strong emphasis\n",
+"html": "<p>**** is not an empty strong emphasis</p>\n"
+},
+{
+"example": 424,
+"section": "Emphasis and strong emphasis",
+"markdown": "__foo _bar_ baz__\n",
+"html": "<p><strong>foo <em>bar</em> baz</strong></p>\n"
+},
+{
+"example": 427,
+"section": "Emphasis and strong emphasis",
+"markdown": "**foo **bar****\n",
+"html": "<p><strong>foo <strong>bar</strong></strong></p>\n"
+},
+{
+"example": 430,
+"section": "Emphasis and strong emphasis",
+"markdown": "***foo* bar**\n",
+"html": "<p><strong><em>foo</em> bar</strong></p>\n"
+},
+{
+"example": 433,
+"section": "Emphasis and strong emphasis",
+"markdown": "**foo [*bar*](/url)**\n",
+"html": "<p><strong>foo <a href=\"/url\"><em>bar</em></a></strong></p>\n"
+},
+{
+"example": 436,
+"section": "Emphasis and strong emphasis",
+"markdown": "foo ***\n",
+"html": "<p>foo ***</p>\n"
+},
+{
+"example": 439,
+"section": "Emphasis and strong emphasis",
+"markdown": "foo *****\n",
+"html": "<p>foo *****</p>\n"
+},
+{
+"example": 442,
+"section": "Emphasis and strong emphasis",
+"markdown": "**foo*\n",
+"html": "<p>*<em>foo</em></p>\n"
+},
+{
+"example": 445,
+"section": "Emphasis and strong emphasis",
+"markdown": "****foo*\n",
+"html": "<p>***<em>foo</em></p>\n"
+},
+{
+"example": 448,
+"section": "Emphasis and strong emphasis",
+"markdown": "foo ___\n",
+"html": "<p>foo ___</p>\n"
+},
+{
+"example": 451,
+"section": "Emphasis and strong emphasis",
+"markdown": "foo _____\n",
+"html": "<p>foo _____</p>\n"
+},
+{
+"example": 454,
+"section": "Emphasis and strong emphasis",
+"markdown": "__foo_\n",
+"html": "<p>_<em>foo</em></p>\n"
+},
+{
+"example": 457,
+"section": "Emphasis and strong emphasis",
+"markdown": "____foo_\n",
+"html": "<p>___<em>foo</em></p>\n"
+},
+{
+"example": 460,
+"section": "Emphasis and strong emphasis",
+"markdown": "**foo**\n",
+"html": "<p><strong>foo</strong></p>\n"
+},
+{
+"example": 463,
+"section": "Emphasis and strong emphasis",
+"markdown": "_*foo*_\n",
+"html": "<p><em><em>foo</em></em></p>\n"
+},
+{
+"example": 466,
+"section": "Emphasis and strong emphasis",
+"markdown": "******foo******\n",
+"html": "<p><strong><strong><strong>foo</strong></strong></strong></p>\n"
+},
+{
+"example": 469,
+"section": "Emphasis and strong emphasis",
+"markdown": "*foo _bar* baz_\n",
+"html": "<p><em>foo _bar</em> baz_</p>\n"
+},
+{
+"example": 472,
+"section": "Emphasis and strong emphasis",
+"markdown": "*foo *bar baz*\n",
+"html": "<p>*foo <em>bar baz</em></p>\n"
+},
+{
+"example": 475,
+"section": "Emphasis and strong emphasis",
+"markdown": "*<img src=\"foo\" title=\"*\"/>\n",
+"html": "<p>*<img src=\"foo\" title=\"*\"/></p>\n"
+},
+{
+"example": 478,
+"section": "Emphasis and strong emphasis",
+"markdown": "*a `*`*\n",
+"html": "<p><em>a <code>*</code></em></p>\n"
+},
+{
+"example": 481,
+"section": "Emphasis and strong emphasis",
+"markdown": "__a<https://foo.bar/?q=__>\n",
+"html": "<p>__a<a href=\"https://foo.bar/?q=__\">https://foo.bar/?q=__</a></p>\n"
+},
+{
+"example": 484,
+"section": "Links",
+"markdown": "[](./target.md)\n",
+"html": "<p><a href=\"./target.md\"></a></p>\n"
+},
+{
+"example": 487,
+"section": "Links",
+"markdown": "[]()\n",
+"html": "<p><a href=\"\"></a></p>\n"
+},
+{
+"example": 490,
+"section": "Links",
+"markdown": "[link](foo\nbar)\n",
+"html": "<p>[link](foo\nbar)</p>\n"
+},
+{
+"example": 493,
+"section": "Links",
+"markdown": "[link](<foo\\>)\n",
+"html": "<p>[link](&lt;foo&gt;)</p>\n"
+},
+{
+"example": 496,
+"section": "Links",
+"markdown": "[link](foo(and(bar)))\n",
+"html": "<p><a href=\"foo(and(bar))\">link</a></p>\n"
+},
+{
+"example": 499,
+"section": "Links",
+"markdown": "[link](<foo(and(bar)>)\n",
+"html": "<p><a href=\"foo(and(bar)\">link</a></p>\n"
+},
+{
+"example": 502,
+"section": "Links",
+"markdown": "[link](foo\\bar)\n",
+"html": "<p><a href=\"foo%5Cbar\">link</a></p>\n"
+},
+{
+"example": 505,
+"section": "Links",
+"markdown": "[link](/url \"title\")\n[link](/url 'title')\n[link](/url (title))\n",
+"html": "<p><a href=\"/url\" title=\"title\">link</a>\n<a href=\"/url\" title=\"title\">link</a>\n<a href=\"/url\" title=\"title\">link</a></p>\n"
+},
+{
+"example": 508,
+"section": "Links",
+"markdown": "[link](/url \"title \"and\" title\")\n",
+"html": "<p>[link](/url &quot;title &quot;and&quot; title&quot;)</p>\n"
+},
+{
+"example": 511,
+"section": "Links",
+"markdown": "[link] (/uri)\n",
+"html": "<p>[link] (/uri)</p>\n"
+},
+{
+"example": 514,
+"section": "Links",
+"markdown": "[link [bar](/uri)\n",
+"html": "<p>[link <a href=\"/uri\">bar</a></p>\n"
+},
+{
+"example": 517,
+"section": "Links",
+"markdown": "[![moon](moon.jpg)](/uri)\n",
+"html": "<p><a href=\"/uri\"><img src=\"moon.jpg\" alt=\"moon\" /></a></p>\n"
+},
+{
+"example": 520,
+"section": "Links",
+"markdown": "![[[foo](uri1)](uri2)](uri3)\n",
+"html": "<p><img src=\"uri3\" alt=\"[foo](uri2)\" /></p>\n"
+},
+{
+"example": 523,
+"section": "Links",
+"markdown": "*foo [bar* baz]\n",
+"html": "<p><em>foo [bar</em> baz]</p>\n"
+},
+{
+"example": 526,
+"section": "Links",
+"markdown": "[foo<https://example.com/?search=](uri)>\n",
+"html": "<p>[foo<a href=\"https://example.com/?search=%5D(uri)\">https://example.com/?search=](uri)</a></p>\n"
+},
+{
+"example": 529,
+"section": "Links",
+"markdown": "[link \\[bar][ref]\n\n[ref]: /uri\n",
+"html": "<p><a href=\"/uri\">link [bar</a></p>\n"
+},
+{
+"example": 532,
+"section": "Links",
+"markdown": "[foo [bar](/uri)][ref]\n\n[ref]: /uri\n",
+"html": "<p>[foo <a href=\"/uri\">bar</a>]<a href=\"/uri\">ref</a></p>\n"
+},
+{
+"example": 535,
+"section": "Links",
+"markdown": "[foo *bar][ref]*\n\n[ref]: /uri\n",
+"html": "<p><a href=\"/uri\">foo *bar</a>*</p>\n"
+},
+{
+"example": 538,
+"section": "Links",
+"markdown": "[foo<https://example.com/?search=][ref]>\n\n[ref]: /uri\n",
+"html": "<p>[foo<a href=\"https://example.com/?search=%5D%5Bref%5D\">https://example.com/?search=][ref]</a></p>\n"
+},
+{
+"example": 541,
+"section": "Links",
+"markdown": "[Foo\n  bar]: /url\n\n[Baz][Foo bar]\n",
+"html": "<p><a href=\"/url\">Baz</a></p>\n"
+},
+{
+"example": 544,
+"section": "Links",
+"markdown": "[foo]: /url1\n\n[foo]: /url2\n\n[bar][foo]\n",
+"html": "<p><a href=\"/url1\">bar</a></p>\n"
+},
+{
+"example": 547,
+"section": "Links",
+"markdown": "[foo][ref[bar]]\n\n[ref[bar]]: /uri\n",
+"html": "<p>[foo][ref[bar]]</p>\n<p>[ref[bar]]: /uri</p>\n"
+},
+{
+"example": 550,
+"section": "Links",
+"markdown": "[bar\\\\]: /uri\n\n[bar\\\\]\n",
+"html": "<p><a href=\"/uri\">bar\\</a></p>\n"
+},
+{
+"example": 553,
+"section": "Links",
+"markdown": "[foo][]\n\n[foo]: /url \"title\"\n",
+"html": "<p><a href=\"/url\" title=\"title\">foo</a></p>\n"
+},
+{
+"example": 556,
+"section": "Links",
+"markdown": "[foo] \n[]\n\n[foo]: /url \"title\"\n",
+"html": "<p><a href=\"/url\" title=\"title\">foo</a>\n[]</p>\n"
+},
+{
+"example": 559,
+"section": "Links",
+"markdown": "[[*foo* bar]]\n\n[*foo* bar]: /url \"title\"\n",
+"html": "<p>[<a href=\"/url\" title=\"title\"><em>foo</em> bar</a>]</p>\n"
+},
+{
+"example": 562,
+"section": "Links",
+"markdown": "[foo] bar\n\n[foo]: /url\n",
+"html": "<p><a href=\"/url\">foo</a> bar</p>\n"
+},
+{
+"example": 565,
+"section": "Links",
+"markdown": "[foo][bar]\n\n[foo]: /url1\n[bar]: /url2\n",
+"html": "<p><a href=\"/url2\">foo</a></p>\n"
+},
+{
+"example": 568,
+"section": "Links",
+"markdown": "[foo](not a link)\n\n[foo]: /url1\n",
+"html": "<p><a href=\"/url1\">foo</a>(not a link)</p>\n"
+},
+{
+"example": 571,
+"section": "Links",
+"markdown": "[foo][bar][baz]\n\n[baz]: /url1\n[foo]: /url2\n",
+"html": "<p>[foo]<a href=\"/url1\">bar</a></p>\n"
+},
+{
+"example": 574,
+"section": "Images",
+"markdown": "![foo ![bar](/url)](/url2)\n",
+"html": "<p><img src=\"/url2\" alt=\"foo bar\" /></p>\n"
+},
+{
+"example": 577,
+"section": "Images",
+"markdown": "![foo *bar*][foobar]\n\n[FOOBAR]: train.jpg \"train & tracks\"\n",
+"html": "<p><img src=\"train.jpg\" alt=\"foo bar\" title=\"train &amp; tracks\" /></p>\n"
+},
+{
+"example": 580,
+"section": "Images",
+"markdown": "![foo](<url>)\n",
+"html": "<p><img src=\"url\" alt=\"foo\" /></p>\n"
+},
+{
+"example": 583,
+"section": "Images",
+"markdown": "![foo][bar]\n\n[BAR]: /url\n",
+"html": "<p><img src=\"/url\" alt=\"foo\" /></p>\n"
+},
+{
+"example": 586,
+"section": "Images",
+"markdown": "![Foo][]\n\n[foo]: /url \"title\"\n",
+"html": "<p><img src=\"/url\" alt=\"Foo\" title=\"title\" /></p>\n"
+},
+{
+"example": 589,
+"section": "Images",
+"markdown": "![*foo* bar]\n\n[*foo* bar]: /url \"title\"\n",
+"html": "<p><img src=\"/url\" alt=\"foo bar\" title=\"title\" /></p>\n"
+},
+{
+"example": 592,
+"section": "Images",
+"markdown": "!\\[foo]\n\n[foo]: /url \"title\"\n",
+"html": "<p>![foo]</p>\n"
+},
+{
+"example": 595,
+"section": "Autolinks",
+"markdown": "<https://foo.bar.baz/test?q=hello&id=22&boolean>\n",
+"html": "<p><a href=\"https://foo.bar.baz/test?q=hello&amp;id=22&amp;boolean\">https://foo.bar.baz/test?q=hello&amp;id=22&amp;boolean</a></p>\n"
+},
+{
+"example": 598,
+"section": "Autolinks",
+"markdown": "<a+b+c:d>\n",
+"html": "<p><a href=\"a+b+c:d\">a+b+c:d</a></p>\n"
+},
+{
+"example": 601,
+"section": "Autolinks",
+"markdown": "<localhost:5001/foo>\n",
+"html": "<p><a href=\"localhost:5001/foo\">localhost:5001/foo</a></p>\n"
+},
+{
+"example": 604,
+"section": "Autolinks",
+"markdown": "<foo@bar.example.com>\n",
+"html": "<p><a href=\"mailto:foo@bar.example.com\">foo@bar.example.com</a></p>\n"
+},
+{
+"example": 607,
+"section": "Autolinks",
+"markdown": "<>\n",
+"html": "<p>&lt;&gt;</p>\n"
+},
+{
+"example": 610,
+"section": "Autolinks",
+"markdown": "<foo.bar.baz>\n",
+"html": "<p>&lt;foo.bar.baz&gt;</p>\n"
+},
+{
+"example": 613,
+"section": "Raw HTML",
+"markdown": "<a><bab><c2c>\n",
+"html": "<p><a><bab><c2c></p>\n"
+},
+{
+"example": 616,
+"section": "Raw HTML",
+"markdown": "<a foo=\"bar\" bam = 'baz <em>\"</em>'\n_boolean zoop:33=zoop:33 />\n",
+"html": "<p><a foo=\"bar\" bam = 'baz <em>\"</em>'\n_boolean zoop:33=zoop:33 /></p>\n"
+},
+{
+"example": 619,
+"section": "Raw HTML",
+"markdown": "<a h*#ref=\"hi\">\n",
+"html": "<p>&lt;a h*#ref=&quot;hi&quot;&gt;</p>\n"
+},
+{
+"example": 622,
+"section": "Raw HTML",
+"markdown": "<a href='bar'title=title>\n",
+"html": "<p>&lt;a href='bar'title=title&gt;</p>\n"
+},
+{
+"example": 625,
+"section": "Raw HTML",
+"markdown": "foo <!-- this is a --\ncomment - with hyphens -->\n",
+"html": "<p>foo <!-- this is a --\ncomment - with hyphens --></p>\n"
+},
+{
+"example": 628,
+"section": "Raw HTML",
+"markdown": "foo <!ELEMENT br EMPTY>\n",
+"html": "<p>foo <!ELEMENT br EMPTY></p>\n"
+},
+{
+"example": 631,
+"section": "Raw HTML",
+"markdown": "foo <a href=\"\\*\">\n",
+"html": "<p>foo <a href=\"\\*\"></p>\n"
+},
+{
+"example": 634,
+"section": "Hard line breaks",
+"markdown": "foo\\\nbaz\n",
+"html": "<p>foo<br />\nbaz</p>\n"
+},
+{
+"example": 637,
+"section": "Hard line breaks",
+"markdown": "foo\\\n     bar\n",
+"html": "<p>foo<br />\nbar</p>\n"
+},
+{
+"example": 640,
+"section": "Hard line breaks",
+"markdown": "`code  \nspan`\n",
+"html": "<p><code>code   span</code></p>\n"
+},
+{
+"example": 643,
+"section": "Hard line breaks",
+"markdown": "<a href=\"foo\\\nbar\">\n",
+"html": "<p><a href=\"foo\\\nbar\"></p>\n"
+},
+{
+"example": 646,
+"section": "Hard line breaks",
+"markdown": "### foo\\\n",
+"html": "<h3>foo\\</h3>\n"
+},
+{
+"example": 649,
+"section": "Soft line breaks",
+"markdown": "foo \n baz\n",
+"html": "<p>foo\nbaz</p>\n"
+},
+{
+"example": 652,
+"section": "Textual content",
+"markdown": "Multiple     spaces\n",
+"html": "<p>Multiple     spaces</p>\n"
+}
+]
