@@ -1,0 +1,6 @@
+FROM ghcr.io/local-inference-lab/flare:0.7.5
+USER root
+COPY --chmod=0755 flare/flare /usr/local/bin/flare
+COPY flare/LICENSE flare/NOTICE flare/THIRD_PARTY_NOTICES.md /usr/share/doc/flare/
+USER flare
+LABEL org.opencontainers.image.version=0.7.11 org.opencontainers.image.description="Upstream HyperFlare v0.7.11 release binary (tgz sha256 42e323ca...) on the LIL 0.7.5 base"

@@ -1,5 +1,66 @@
 # LinkedIn posts
 
+## DeepSeek-V4.1-Flash-1214 PAIR8K on two RTX PRO 6000: same speed for one request, up to 33% more for sixteen (2026-12-25, image: static/dsv41-pair8k-card.png)
+
+Published: pending.
+
+This morning local-inference-lab published a new package of DeepSeek-V4.1-Flash-1214 for two RTX PRO 6000: PAIR8K, 2.60 bits per weight. The model card claims a 27% lower KL divergence than the 2.35-bit package I run, about 31,800 tok/s prefill, and 45% more throughput with sixteen requests.
+
+The publisher measured at 600 W per card. My Max-Q cards run at 325 W, so I tested it on my cards on the same day as the old package.
+
+First I needed an engine. The package needs Flare 0.7.7, and the published images stop at 0.7.5. I put NVIDIA's v0.7.11 release binary on top of the old image, after a check of its SHA-256.
+
+Same cards, same scripts, 325 W:
+
+• one request, thinking on: 227 against 223 tok/s
+• eight requests: 792 against 625 tok/s
+• sixteen 700-token code answers: 1,646 against 1,236 tok/s in total
+• prefill on 43,625 tokens: about 23,000 tok/s for both
+
+So the 31,800 prefill needs more power than my cards have. The gain shows only with several requests at once.
+
+On eight coding tasks with hidden tests, PAIR8K solved 23 of 24 runs and the old package 24 of 24. On a CommonMark renderer from the spec, PAIR8K passed 652 of 652 in four clean runs. Both packages sit at the ceiling of my tasks, so the quality gain is the publisher's number, not mine.
+
+The old package still starts at boot. PAIR8K is on disk, one minute away.
+
+These are local tests on one machine, one to four runs each.
+
+The Containerfile, the tables and the raw output:
+https://stondo.github.io/posts/deepseek-v4.1-flash-1214-pair8k-two-rtx-pro-6000/
+
+---
+
+## Muse Glimmer 1.5 on one RTX 5090 with Basalt: a 30B dense model replaces Qwen4, and two of my fixes are in the release (2026-12-25, image: static/glimmer-card.png)
+
+Published: pending.
+
+On December 21 I replaced Qwen4-35B-A3B on my RTX 5090 with Meta's Muse Glimmer 1.5 30B. It is a dense model, and it scores 31 on the Artificial Analysis index against 24 for Qwen4.
+
+The whole model fits on the card. Meta's NVFP4 weights take 17.9 GiB, and an int8 KV cache for 1M tokens takes 7.1 GiB. Nothing runs from RAM.
+
+Two bugs in Basalt stood in the way:
+
+• The reply parser found Glimmer's framing markers by their text. When the model wrote a marker inside its reasoning, the message ended there.
+• A start with vision charged the image encoder's VRAM twice. A context that the dry run approved could then fail.
+
+I sent a fix for each. The maintainer merged both, and Basalt 0.11.0 ships them.
+
+Then eight coding tasks in OpenCode, three runs each, scored with hidden tests, one request at a time:
+
+• Qwen4: 24 of 24 runs solved in 1,820 s, median 23,005 tokens per run
+• Glimmer: 21 of 24 in 1,204 s, median 7,238 tokens
+
+Glimmer's three misses are the same test: it did not export a renamed function's old name from the package.
+
+A harder task asks for a CommonMark renderer written from the spec and scores it on 652 examples. Glimmer passed 652, 651, 652 and 652, in 8 to 12 minutes per run. Qwen4 reasoned more than ten times longer and ran out of the 45-minute limit twice.
+
+These are local tests on one card, three or four runs each.
+
+The two fixes, the tables and the CommonMark task with its hidden scorer:
+https://stondo.github.io/posts/muse-glimmer-1.5-basalt-rtx5090-replaces-qwen4/
+
+---
+
 ## DeepSeek-V4.1-Flash-1214 on two RTX PRO 6000 with Flare: third try, and it replaces ERNIE 5.5 (2026-12-19, image: static/dsv41-1214-card.png)
 
 Published: 2026-12-19, about 13:05 CET, with the card image. The post tool confirmed the post but returned no URN. A read-back of the activity page found the post once, with its image (permalink pending).

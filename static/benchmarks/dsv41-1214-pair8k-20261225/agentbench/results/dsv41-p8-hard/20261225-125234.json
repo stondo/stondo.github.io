@@ -1,0 +1,86 @@
+[
+ {
+  "lane": "dsv41-p8",
+  "task": "t9-commonmark",
+  "run": 1,
+  "rc": 143,
+  "wall_s": 582.8,
+  "passed": 375,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 1649 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 35,
+  "steps": 35,
+  "tokens": {
+   "input": 70442,
+   "output": 35624,
+   "reasoning": 51602
+  },
+  "errors": []
+ },
+ {
+  "lane": "dsv41-p8",
+  "task": "t9-commonmark",
+  "run": 2,
+  "rc": 143,
+  "wall_s": 584.8,
+  "passed": 484,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 1576 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 36,
+  "steps": 33,
+  "tokens": {
+   "input": 50447,
+   "output": 16754,
+   "reasoning": 63420
+  },
+  "errors": []
+ },
+ {
+  "lane": "dsv41-p8",
+  "task": "t9-commonmark",
+  "run": 3,
+  "rc": 0,
+  "wall_s": 739.5,
+  "passed": 652,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 1543 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 58,
+  "steps": 58,
+  "tokens": {
+   "input": 79675,
+   "output": 30750,
+   "reasoning": 105510
+  },
+  "errors": []
+ },
+ {
+  "lane": "dsv41-p8",
+  "task": "t9-commonmark",
+  "run": 4,
+  "rc": 0,
+  "wall_s": 624.6,
+  "passed": 652,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 1710 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 37,
+  "steps": 38,
+  "tokens": {
+   "input": 35190,
+   "output": 22041,
+   "reasoning": 90755
+  },
+  "errors": []
+ }
+]

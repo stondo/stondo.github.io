@@ -1,0 +1,43 @@
+=== p8 2026-12-25T12:23:33+01:00
+325.00 W 325.00 W 
+--- smoke 1
+PASS want='1591' content='1591' reasoning_chars=68 finish=stop tokens=31 decode=241 t/s
+PASS want='canberra' content='Canberra' reasoning_chars=45 finish=stop tokens=14 decode=221 t/s
+PASS want='3' content='3' reasoning_chars=97 finish=stop tokens=33 decode=213 t/s
+PASS want='14:30' content='min = 12:15  \n+ 25 min stop = 12:40  \n+ 1 h 50 min travel = 14:30\n\nAnswer: 14:30' reasoning_chars=151 finish=stop tokens=103 decode=340 t/s
+decode prose: 439 tok @ 204 t/s (ttft 0.05s)
+decode code: 562 tok @ 376 t/s (ttft 0.05s)
+prefill: 43625 prompt tok, ttft 1.92s -> 22708 tok/s | answer '2399'
+--- smoke 2
+PASS want='1591' content='1591' reasoning_chars=68 finish=stop tokens=31 decode=261 t/s
+PASS want='canberra' content='Canberra' reasoning_chars=82 finish=stop tokens=22 decode=265 t/s
+PASS want='3' content='3' reasoning_chars=107 finish=stop tokens=40 decode=217 t/s
+PASS want='14:30' content='min = 12:15  \n12:15 + 25 min = 12:40  \n12:40 + 1 h 50 min = 14:30\n\nAnswer: 14:30' reasoning_chars=118 finish=stop tokens=101 decode=300 t/s
+decode prose: 421 tok @ 205 t/s (ttft 0.00s)
+decode code: 754 tok @ 364 t/s (ttft 0.00s)
+prefill: 43625 prompt tok, ttft 1.83s -> 23848 tok/s | answer '2399'
+--- speed256 1
+c=1:  232.2 tok/s aggregate,   2.2s wall
+c=2:  301.1 tok/s aggregate,   3.4s wall
+c=4:  530.7 tok/s aggregate,   3.9s wall
+c=8:  792.5 tok/s aggregate,   5.2s wall
+--- speed256 2
+c=1:  227.3 tok/s aggregate,   2.3s wall
+c=2:  311.7 tok/s aggregate,   3.3s wall
+c=4:  733.5 tok/s aggregate,   2.8s wall
+c=8:  966.2 tok/s aggregate,   4.2s wall
+--- concurrency 700 tok thinking off
+code C=1: 700 tok in 2.1s -> 341 tok/s total, 341 per stream
+code C=4: 2258 tok in 2.9s -> 785 tok/s total, 196 per stream
+code C=8: 5600 tok in 4.2s -> 1319 tok/s total, 165 per stream
+code C=16: 10833 tok in 6.6s -> 1646 tok/s total, 103 per stream
+prose C=1: 509 tok in 2.6s -> 195 tok/s total, 195 per stream
+prose C=4: 1998 tok in 4.7s -> 424 tok/s total, 106 per stream
+prose C=8: 3897 tok in 5.3s -> 729 tok/s total, 91 per stream
+prose C=16: 7871 tok in 7.5s -> 1043 tok/s total, 65 per stream
+--- longreq 128K
+longreq: OK in 5s | prompt_tokens=115042 completion=57
+  content: '6104'
+  reasoning: 'We need answer just number. Need determine last line number. The text starts Line 0 through? It appears enormous, ends Line 6104. Need verify actual last line a'
+--- power during run
+315.61 W 316.81 W 

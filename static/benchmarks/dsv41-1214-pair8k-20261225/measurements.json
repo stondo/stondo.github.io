@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-25",
+ "hardware": "2x RTX PRO 6000 Blackwell Max-Q, 325 W limit, AM5 desktop board, tensor parallel 2, Engram tables on disk",
+ "packages": {
+  "v4": {
+   "repo": "local-inference-lab/DeepSeek-V4.1-Flash-1214-TrellisMX-2.35bpw-FLARE",
+   "revision": "gb202 41a528b",
+   "engine": "flare 0.7.5-lil-dcp",
+   "mtp": "--mtp-draft-tokens 7 --mtp-adaptive-verification --mtp-max-verification-token-budget 64 --mtp-adaptive-verification-alpha 1.0",
+   "publisher_ood15_kl": 0.0387,
+   "publisher_top1": 0.9198
+  },
+  "p8": {
+   "repo": "local-inference-lab/DeepSeek-V4.1-Flash-1214-BVT33-PAIR8K-2.60bpw-FLARE",
+   "revision": "gb202 9288ceff2e3cf88ae1ac8a372cd238c4c02ef4c8",
+   "download_gib": 372.65,
+   "deployment": "gb202-tp2",
+   "engine": "flare 0.7.11 (upstream release binary on the LIL 0.7.5 image, see Containerfile)",
+   "mtp": "--mtp-draft-tokens 7",
+   "loaded_gib_per_gpu": 92.61,
+   "kv_tokens": 2097152,
+   "publisher_ood15_kl": 0.02838,
+   "publisher_top1": 0.9281,
+   "publisher_note": "publisher speeds at 600 W"
+  },
+  "p8dcp": {
+   "deployment": "gb202-tp2-dcp2",
+   "kv_tokens": 4237824,
+   "publisher_ood15_kl": 0.02582,
+   "publisher_top1": 0.9312
+  }
+ },
+ "common_flags": "--gpus 0,1 --max-concurrency 16 --scheduler-policy balanced --kv-cache-limit memory --bypass-performance-check --embedding-table-storage disk --embedding-table-cache-size 32G --prefix-cache-memory 12G",
+ "speed_test_256_tokens": {
+  "method": "256 output tokens, thinking on, two runs, aggregate tok/s",
+  "v4": {
+   "run1": {
+    "1": 233.2,
+    "2": 318.6,
+    "4": 447.3,
+    "8": 641.8
+   },
+   "run2": {
+    "1": 222.9,
+    "2": 323.8,
+    "4": 462.8,
+    "8": 625.0
+   }
+  },
+  "p8": {
+   "run1": {
+    "1": 232.2,
+    "2": 301.1,
+    "4": 530.7,
+    "8": 792.5
+   },
+   "run2": {
+    "1": 227.3,
+    "2": 311.7,
+    "4": 733.5,
+    "8": 966.2
+   }
+  },
+  "p8dcp": {
+   "run1": {
+    "1": 225.9,
+    "2": 320.8,
+    "4": 786.4,
+    "8": 645.9
+   },
+   "run2": {
+    "1": 226.5,
+    "2": 304.1,
+    "4": 719.5,
+    "8": 944.0
+   }
+  }
+ },
+ "concurrency_700_tokens_thinking_off": {
+  "method": "one run, total tok/s",
+  "v4": {
+   "code": {
+    "1": 324,
+    "4": 663,
+    "8": 951,
+    "16": 1236
+   },
+   "prose": {
+    "1": 202,
+    "4": 429,
+    "8": 621,
+    "16": 854
+   }
+  },
+  "p8": {
+   "code": {
+    "1": 341,
+    "4": 785,
+    "8": 1319,
+    "16": 1646
+   },
+   "prose": {
+    "1": 195,
+    "4": 424,
+    "8": 729,
+    "16": 1043
+   }
+  },
+  "p8dcp": {
+   "code": {
+    "1": 308,
+    "4": 876,
+    "8": 1204,
+    "16": 1533
+   },
+   "prose": {
+    "1": 196,
+    "4": 419,
+    "8": 695,
+    "16": 1011
+   }
+  }
+ },
+ "smoke": {
+  "method": "4 exact answers thinking on (2 runs), decode thinking off, prefill of a 43,625-token prompt",
+  "v4": {
+   "exact": "4/4 x2",
+   "code_tps": [
+    379,
+    389
+   ],
+   "prose_tps": [
+    194,
+    202
+   ],
+   "prefill_tps": [
+    22673,
+    22591
+   ]
+  },
+  "p8": {
+   "exact": "4/4 x2",
+   "code_tps": [
+    376,
+    364
+   ],
+   "prose_tps": [
+    204,
+    205
+   ],
+   "prefill_tps": [
+    22708,
+    23848
+   ]
+  },
+  "p8dcp": {
+   "exact": "4/4 x2",
+   "code_tps": [
+    348,
+    340
+   ],
+   "prose_tps": [
+    192,
+    188
+   ],
+   "prefill_tps": [
+    22089,
+    22998
+   ]
+  }
+ },
+ "needle_115042_tokens": {
+  "v4": "right, 5 s",
+  "p8": "right, 5 s",
+  "p8dcp": "right, 5 s"
+ },
+ "agent_bench": {
+  "method": "8 tasks x 3 runs, OpenCode 2.6.7 headless, effort high, 3 runs at a time; tasks in static/benchmarks/dsv41-1214-flare-20261219/agentbench",
+  "v4_control": {
+   "hidden_tests_passed": 450,
+   "hidden_tests_total": 450,
+   "runs": 24,
+   "runs_fully_solved": 24,
+   "wall_s_all_runs": 898,
+   "wall_s_median_run": 36.3,
+   "output_plus_reasoning_tokens_median_run": 5020,
+   "misses": []
+  },
+  "p8": {
+   "hidden_tests_passed": 444,
+   "hidden_tests_total": 450,
+   "runs": 24,
+   "runs_fully_solved": 23,
+   "wall_s_all_runs": 926,
+   "wall_s_median_run": 22.0,
+   "output_plus_reasoning_tokens_median_run": 3432,
+   "misses": [
+    {
+     "task": "t4-rotate",
+     "run": 1,
+     "passed": 3,
+     "total": 9
+    }
+   ]
+  }
+ },
+ "commonmark_t9": {
+  "method": "same task as the Glimmer bundle, 2 runs at a time; rc 143 = outside SIGTERM, replaced by reruns",
+  "p8": [
+   {
+    "source": "dsv41-p8-hard",
+    "run": 1,
+    "rc": 143,
+    "passed": 375,
+    "wall_s": 583,
+    "reasoning_tokens": 51602,
+    "output_tokens": 35624,
+    "clean": false
+   },
+   {
+    "source": "dsv41-p8-hard",
+    "run": 2,
+    "rc": 143,
+    "passed": 484,
+    "wall_s": 585,
+    "reasoning_tokens": 63420,
+    "output_tokens": 16754,
+    "clean": false
+   },
+   {
+    "source": "dsv41-p8-hard",
+    "run": 3,
+    "rc": 0,
+    "passed": 652,
+    "wall_s": 740,
+    "reasoning_tokens": 105510,
+    "output_tokens": 30750,
+    "clean": true
+   },
+   {
+    "source": "dsv41-p8-hard",
+    "run": 4,
+    "rc": 0,
+    "passed": 652,
+    "wall_s": 625,
+    "reasoning_tokens": 90755,
+    "output_tokens": 22041,
+    "clean": true
+   },
+   {
+    "source": "dsv41-p8-hard-rerun",
+    "run": 1,
+    "rc": 0,
+    "passed": 652,
+    "wall_s": 485,
+    "reasoning_tokens": 64992,
+    "output_tokens": 23004,
+    "clean": true
+   },
+   {
+    "source": "dsv41-p8-hard-rerun",
+    "run": 2,
+    "rc": 0,
+    "passed": 652,
+    "wall_s": 450,
+    "reasoning_tokens": 60417,
+    "output_tokens": 21665,
+    "clean": true
+   }
+  ],
+  "v4_reference_2026_12_19": {
+   "passed": [
+    652,
+    652,
+    652,
+    652
+   ],
+   "wall_s": [
+    723,
+    576,
+    792,
+    635
+   ]
+  }
+ }
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "lane": "dsv41-p8",
+  "task": "t9-commonmark",
+  "run": 1,
+  "rc": 0,
+  "wall_s": 485.1,
+  "passed": 652,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 1917 insertions(+), 3 deletions(-)"
+  ],
+  "tool_calls": 29,
+  "steps": 30,
+  "tokens": {
+   "input": 25360,
+   "output": 23004,
+   "reasoning": 64992
+  },
+  "errors": []
+ },
+ {
+  "lane": "dsv41-p8",
+  "task": "t9-commonmark",
+  "run": 2,
+  "rc": 0,
+  "wall_s": 449.5,
+  "passed": 652,
+  "total": 652,
+  "existing_tests_modified": [],
+  "diffstat": [
+   " 1 file changed, 1829 insertions(+), 2 deletions(-)"
+  ],
+  "tool_calls": 21,
+  "steps": 22,
+  "tokens": {
+   "input": 66907,
+   "output": 21665,
+   "reasoning": 60417
+  },
+  "errors": []
+ }
+]
